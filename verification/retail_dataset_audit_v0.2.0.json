@@ -1,0 +1,180 @@
+{
+  "version": "0.2.0",
+  "rows": 5544,
+  "scenario_groups": 1848,
+  "counts": {
+    "source": {
+      "authored_seed": 144,
+      "generated_from_authored_template": 5400
+    },
+    "family": {
+      "dues": 462,
+      "sales_vs_cash": 462,
+      "affordability": 462,
+      "allocation": 462,
+      "discount": 462,
+      "period_compare": 462,
+      "expenses": 462,
+      "profit": 462,
+      "late_receipts": 462,
+      "supplier_due": 462,
+      "cash_runway": 462,
+      "duplicates": 462
+    },
+    "language": {
+      "en": 1848,
+      "hi": 1848,
+      "kn": 1848
+    },
+    "split": {
+      "train": 2808,
+      "validation": 1368,
+      "test": 1368
+    },
+    "action": {
+      "answer": 5313,
+      "clarify": 231
+    },
+    "initial_action": {
+      "answer": 4728,
+      "clarify": 816
+    },
+    "turns": {
+      "single_turn": 4959,
+      "multi_turn": 585
+    },
+    "tools": {
+      "read_only_dues": 462,
+      "read_only_sales_vs_cash": 462,
+      "read_only_affordability": 462,
+      "read_only_allocation": 462,
+      "read_only_discount": 462,
+      "read_only_period_compare": 462,
+      "read_only_expenses": 462,
+      "read_only_profit": 462,
+      "read_only_late_receipts": 462,
+      "read_only_supplier_due": 462,
+      "read_only_cash_runway": 462,
+      "read_only_duplicates": 462
+    }
+  },
+  "mapping_status_rows": {
+    "partial": 3234,
+    "unsupported": 2310
+  },
+  "mapping_by_tool": {
+    "read_only_affordability": {
+      "status": "partial",
+      "dataset_tool": "read_only_affordability",
+      "app_tool": "affordability",
+      "reason": "Dataset cash snapshots and commitments become supplied scenario inputs, not verified app ledger balances."
+    },
+    "read_only_allocation": {
+      "status": "unsupported",
+      "dataset_tool": "read_only_allocation",
+      "app_tool": null,
+      "reason": "No equivalent allowlisted advisor tool."
+    },
+    "read_only_cash_runway": {
+      "status": "unsupported",
+      "dataset_tool": "read_only_cash_runway",
+      "app_tool": null,
+      "reason": "No equivalent allowlisted advisor tool."
+    },
+    "read_only_discount": {
+      "status": "partial",
+      "dataset_tool": "read_only_discount",
+      "app_tool": "unit_margin",
+      "reason": "Dataset unit cost must be supplied; missing values remain unknown."
+    },
+    "read_only_dues": {
+      "status": "partial",
+      "dataset_tool": "read_only_dues",
+      "app_tool": "customer_dues",
+      "reason": "App uses FIFO payments by party; dataset may specify invoice allocations and unknown completeness."
+    },
+    "read_only_duplicates": {
+      "status": "unsupported",
+      "dataset_tool": "read_only_duplicates",
+      "app_tool": null,
+      "reason": "No equivalent allowlisted advisor tool."
+    },
+    "read_only_expenses": {
+      "status": "partial",
+      "dataset_tool": "read_only_expenses",
+      "app_tool": "compare_periods",
+      "reason": "App returns expense change, not percentage change."
+    },
+    "read_only_late_receipts": {
+      "status": "partial",
+      "dataset_tool": "read_only_late_receipts",
+      "app_tool": "delayed_payment",
+      "reason": "App accepts scenario inputs; expected inflows and all-delayed assumptions must be explicitly mapped."
+    },
+    "read_only_period_compare": {
+      "status": "partial",
+      "dataset_tool": "read_only_period_compare",
+      "app_tool": "compare_periods",
+      "reason": "App returns absolute change, not percentage change."
+    },
+    "read_only_profit": {
+      "status": "unsupported",
+      "dataset_tool": "read_only_profit",
+      "app_tool": null,
+      "reason": "No equivalent allowlisted advisor tool."
+    },
+    "read_only_sales_vs_cash": {
+      "status": "partial",
+      "dataset_tool": "read_only_sales_vs_cash",
+      "app_tool": "period_summary",
+      "reason": "Dataset summary fixtures are not complete historical ledgers."
+    },
+    "read_only_supplier_due": {
+      "status": "unsupported",
+      "dataset_tool": "read_only_supplier_due",
+      "app_tool": null,
+      "reason": "No equivalent allowlisted advisor tool."
+    }
+  },
+  "actual_advisor_tool_comparison_stages": {
+    "numeric_match_partial_semantics": 3003,
+    "semantic_mismatch_invoice_allocation_or_completeness": 231,
+    "missing_input_match": 351,
+    "unsupported": 2544
+  },
+  "actual_advisor_tool_comparison_examples": {
+    "semantic_mismatch_invoice_allocation_or_completeness": [
+      "R00002-en:initial",
+      "R00002-hi:initial",
+      "R00002-kn:initial",
+      "R00050-en:initial",
+      "R00050-hi:initial",
+      "R00050-kn:initial",
+      "R00054-en:initial",
+      "R00054-hi:initial"
+    ]
+  },
+  "exact_question_distinct": 5544,
+  "exact_question_repeated_rows": 0,
+  "normalized_question_distinct": 288,
+  "normalized_question_repeated_rows": 5256,
+  "exact_questions_crossing_splits": 0,
+  "normalized_questions_crossing_splits": 0,
+  "near_duplicate_method": "Casefold, replace digit sequences with <number>, remove punctuation; no semantic paraphrase detection.",
+  "errors": {
+    "question_customer_count_contradiction": 38
+  },
+  "example_ids": {
+    "question_customer_count_contradiction": [
+      "R00004-en",
+      "R00052-en",
+      "R00056-en",
+      "R00060-en",
+      "R00064-en",
+      "R00068-en",
+      "R00072-en",
+      "R00076-en"
+    ]
+  },
+  "arithmetic_scope": "Independent Decimal metric recomputation; does not prove natural-language meaning or translation quality."
+}

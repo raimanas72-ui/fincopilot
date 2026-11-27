@@ -1,0 +1,16 @@
+{
+  "scope": "isolated fictional GST invoice import; maximum permitted bytes and rows",
+  "input_bytes_per_file": 2097152,
+  "input_file_count": 1,
+  "rows": 1000,
+  "validated_audio_bytes": null,
+  "max_field_characters": 256,
+  "elapsed_seconds": 0.423,
+  "baseline_process_working_set_bytes": 94191616,
+  "sampled_peak_process_working_set_bytes": 108306432,
+  "sampled_peak_increase_bytes": 14114816,
+  "python_tracemalloc_peak_bytes": 10510579,
+  "sample_interval_seconds": 0.01,
+  "sample_count": 18,
+  "limitations": "Working set is sampled and may miss brief peaks; tracemalloc excludes native allocations. This is one constructed input and not a worst-case CPU or memory guarantee."
+}

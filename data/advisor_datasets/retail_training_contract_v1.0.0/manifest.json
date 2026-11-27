@@ -1,0 +1,122 @@
+{
+  "source_rows": 5544,
+  "source_groups": 1848,
+  "authored_stems": 48,
+  "generated_situations": 1800,
+  "categories": {
+    "unsupported": 4617,
+    "deterministic_mapping": 927
+  },
+  "by_dimension": {
+    "family": {
+      "affordability": {
+        "unsupported": 462
+      },
+      "allocation": {
+        "unsupported": 462
+      },
+      "cash_runway": {
+        "unsupported": 462
+      },
+      "discount": {
+        "unsupported": 462
+      },
+      "dues": {
+        "unsupported": 462
+      },
+      "duplicates": {
+        "deterministic_mapping": 348,
+        "unsupported": 114
+      },
+      "expenses": {
+        "unsupported": 231,
+        "deterministic_mapping": 231
+      },
+      "late_receipts": {
+        "unsupported": 462
+      },
+      "period_compare": {
+        "deterministic_mapping": 348,
+        "unsupported": 114
+      },
+      "profit": {
+        "unsupported": 462
+      },
+      "sales_vs_cash": {
+        "unsupported": 462
+      },
+      "supplier_due": {
+        "unsupported": 462
+      }
+    },
+    "language": {
+      "en": {
+        "unsupported": 1539,
+        "deterministic_mapping": 309
+      },
+      "hi": {
+        "unsupported": 1539,
+        "deterministic_mapping": 309
+      },
+      "kn": {
+        "unsupported": 1539,
+        "deterministic_mapping": 309
+      }
+    },
+    "source": {
+      "authored_seed": {
+        "unsupported": 120,
+        "deterministic_mapping": 24
+      },
+      "generated_from_authored_template": {
+        "unsupported": 4497,
+        "deterministic_mapping": 903
+      }
+    },
+    "split": {
+      "test": {
+        "unsupported": 1140,
+        "deterministic_mapping": 228
+      },
+      "train": {
+        "unsupported": 2223,
+        "deterministic_mapping": 585
+      },
+      "validation": {
+        "unsupported": 1254,
+        "deterministic_mapping": 114
+      }
+    }
+  },
+  "source_exact_question_cross_split": 0,
+  "source_number_normalized_question_cross_split": 0,
+  "quarantine_reasons": {
+    "receipt allocation and completeness are not stored; empty records do not establish zero": 462,
+    "prior-balance receipt attribution is owner-supplied rather than stored": 462,
+    "verified cash snapshot and commitments are not verified ledger inputs": 462,
+    "invoice labels and payment allocations are not stored as ledger invoice links": 462,
+    "verified unit cost and price records are not represented in the ledger": 462,
+    "expense question asks for cause or rent detail not supported by aggregate evidence": 231,
+    "COGS and completeness are owner assumptions, not verified stock records": 462,
+    "verified cash and expected receipts are not verified ledger inputs": 462,
+    "supplier due dates and allocations are not stored": 462,
+    "verified cash snapshot and historic outflow are not verified ledger inputs": 462,
+    "zero-valued sale is not a valid app transaction": 114,
+    "yesterday question contradicts record dates": 114
+  },
+  "export_rows": 927,
+  "supervised_steps": {
+    "train": 1170,
+    "validation": 228,
+    "test": 456
+  },
+  "source_manifest_sha256": "3b42ed3c04e8671af1c850e416621f0620886871e76c394a7ee2857c3f2f9b4c",
+  "status": "mechanically checked synthetic candidate; accounting and translations require human review; no training performed",
+  "sha256": {
+    "train.jsonl": "71dfc436304b935cceaf7f46ed7595fe0718925fd585e7bfe0210b4d7ef98913",
+    "validation.jsonl": "be47bb67096ea05ced948b1a7def423a5e377236cb6ec58a98c755b2052b3b85",
+    "test.jsonl": "681d197ef8f8a18df077e2bd313ff793263d176aaaaa0bd52a59ece4c38b05e3",
+    "fixtures.jsonl": "000af22be9cb771869099803b10f22dba4a8149f9fba024e26c93ddd32ec0e25",
+    "quarantine.jsonl": "c6217740b448fa87f89b5da4a7e495724410eece1fd4a9c1da098a9509564b4a"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "unwrapped_literal_ui_labels": [],
+  "allowlist": {
+    "GSTIN": "tax identifier",
+    "02 · GSTR-2B": "official return identifier",
+    "Language / भाषा / ಭಾಷೆ": "multilingual language selector"
+  },
+  "additional_allowlist": [
+    "FinCopilot branding",
+    "GST/GSTR-2B/ITC/UPI tax and payment abbreviations",
+    "CSV schema identifiers and source file paths",
+    "Original user-entered names, categories and transcripts",
+    "Historical audit payload and source evidence JSON (immutable)",
+    "Currency symbols, IDs, ISO reference dates"
+  ],
+  "limitations": [
+    "Static scan does not prove complete dynamic or native framework control translation."
+  ]
+}

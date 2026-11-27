@@ -1,0 +1,5 @@
+[1795690960.034963] [061f90028c6c:8    :f]        vfs_fuse.c:413  UCX  ERROR failed to create VFS socket: Operation not permitted
+----------------------------------------------------------------------
+Ran 36 tests in 4.454s
+
+OK

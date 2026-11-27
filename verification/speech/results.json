@@ -1,0 +1,31 @@
+{
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "pronunciation_review": "pending human listening",
+  "samples": [
+    {
+      "language": "en",
+      "voice": "piper-ryan-high",
+      "seconds_to_generate": 5.041,
+      "audio_seconds": 15.39,
+      "text": "Please confirm a cash sale to Demo Shop for ₹1,23,456.78 on 2026-11-26. Sales in 2026-10 were ₹2,000.50.",
+      "bytes": 678956
+    },
+    {
+      "language": "hi",
+      "voice": "espeak-ng-hi-0.2.4",
+      "seconds_to_generate": 0.113,
+      "audio_seconds": 13.41,
+      "text": "कृपया पुष्टि करें: Demo Shop को नकद बिक्री ₹1,23,456.78, तारीख 2026-11-26। 2026-10 में बिक्री ₹2,000.50 थी।",
+      "bytes": 591396
+    },
+    {
+      "language": "kn",
+      "voice": "espeak-ng-kn-0.2.4",
+      "seconds_to_generate": 0.101,
+      "audio_seconds": 17.69,
+      "text": "ದಯವಿಟ್ಟು ದೃಢೀಕರಿಸಿ: Demo Shop ಗೆ ನಗದು ಮಾರಾಟ ₹1,23,456.78, ದಿನಾಂಕ 2026-11-26. 2026-10 ರಲ್ಲಿ ಮಾರಾಟ ₹2,000.50 ಇತ್ತು.",
+      "bytes": 780362
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+[server]
+address = "127.0.0.1"
+enableCORS = true
+enableXsrfProtection = true
+# Defense in depth; application code also enforces stricter per-type limits.
+maxUploadSize = 8

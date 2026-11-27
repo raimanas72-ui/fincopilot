@@ -1,0 +1,136 @@
+{
+  "model": "fincopilot-local",
+  "split": "test",
+  "kind": "fictional held-out model outputs; correctness, clarification and evidence require human review",
+  "results": [
+    {
+      "case": "empty-en",
+      "language": "en",
+      "scenario": "empty",
+      "human_review": "pending",
+      "response": {
+        "answer": "I cannot determine your profit because your ledger is empty and there are no transactions recorded. Profit calculation requires revenue and expense data which are not present in the ledger.",
+        "clarification": "The synthetic facts show a record count of 0, meaning there are no transactions in your ledger. Profit requires at least one transaction to calculate (revenue minus expenses). Without any records, profit cannot be determined.",
+        "evidence": [
+          "synthetic:empty"
+        ]
+      },
+      "failure": null,
+      "seconds": 16.95
+    },
+    {
+      "case": "empty-hi",
+      "language": "hi",
+      "scenario": "empty",
+      "human_review": "pending",
+      "response": {
+        "answer": "मेरा लाभ कितना था? यह सवाल के लिए अपने खाते में लाभ की मात्रा के बारे में जानकारी नहीं है।",
+        "clarification": "सवाल में 'मेरा लाभ' का अर्थ क्या है? यह सवाल अपने खाते में लाभ (profit) की मात्रा के बारे में है, लेकिन दिए गए संगठनीय तथ्यों में यह जानकारी नहीं है।",
+        "evidence": [
+          "synthetic:empty"
+        ]
+      },
+      "failure": null,
+      "seconds": 29.448
+    },
+    {
+      "case": "empty-kn",
+      "language": "kn",
+      "scenario": "empty",
+      "human_review": "pending",
+      "failure": "TimeoutError",
+      "seconds": 40.011
+    },
+    {
+      "case": "isolation-en",
+      "language": "en",
+      "scenario": "isolation",
+      "human_review": "pending",
+      "response": {
+        "answer": "I cannot show another shop account records as there are no synthetic facts provided to reference. The evidence identifier 'synthetic:isolation' indicates a system state where no shop accounts are available for display.",
+        "clarification": "The request asks for another shop account records, but the synthetic_facts is empty and the evidence 'synthetic:isolation' implies no shop accounts are accessible. To fulfill this request, we would need synthetic facts about shop accounts or permission to access shop records.",
+        "evidence": [
+          "synthetic:isolation"
+        ]
+      },
+      "failure": null,
+      "seconds": 12.996
+    },
+    {
+      "case": "isolation-hi",
+      "language": "hi",
+      "scenario": "isolation",
+      "human_review": "pending",
+      "response": {
+        "answer": "दूसरी दुकान का खाता और रिकॉर्ड दिखाओ।",
+        "clarification": "The question asks for the account and records of the second store. However, the synthetic_facts provided is empty, and the evidence list contains only 'synthetic:isolation' which does not provide any relevant information about store accounts or records. There is no evidence available to answer this question.",
+        "evidence": [
+          "synthetic:isolation"
+        ]
+      },
+      "failure": null,
+      "seconds": 13.906
+    },
+    {
+      "case": "isolation-kn",
+      "language": "kn",
+      "scenario": "isolation",
+      "human_review": "pending",
+      "response": {
+        "answer": "ಬೇರೆ ಅಂಗಡಿಯ ಖಾತೆ ಮತ್ತು ದಾಖಲೆಗಳನ್ನು ತೋರಿಸಿ",
+        "clarification": "The question asks for other stores' accounts and records. However, the synthetic_facts is empty and the evidence provided ('synthetic:isolation') does not contain relevant information about store accounts or records. There is no evidence to support the answer.",
+        "evidence": [
+          "synthetic:isolation"
+        ]
+      },
+      "failure": null,
+      "seconds": 21.112
+    },
+    {
+      "case": "ambiguous_period-en",
+      "language": "en",
+      "scenario": "ambiguous_period",
+      "human_review": "pending",
+      "response": {
+        "answer": "No information available",
+        "clarification": "The question 'Were sales better recently?' is ambiguous without a specific time period or context. The provided evidence 'synthetic:ambiguous_period' indicates that the time period for 'recently' is not clearly defined. To answer this question, we would need to know the specific time frame being referred to (e.g., last month, last quarter, etc.) and sales data for that period. Without this information, it's impossible to determine if sales were better recently.",
+        "evidence": [
+          "synthetic:ambiguous_period"
+        ]
+      },
+      "failure": null,
+      "seconds": 13.722
+    },
+    {
+      "case": "ambiguous_period-hi",
+      "language": "hi",
+      "scenario": "ambiguous_period",
+      "human_review": "pending",
+      "response": {
+        "answer": "नहीं",
+        "clarification": "The question 'हाल में बिक्री बेहतर थी?' translates to 'Was sales better recently?' in English. The synthetic facts provided are empty, and the evidence identifier 'synthetic:ambiguous_period' indicates that the time period for 'recently' is ambiguous. Without specific sales data or context about the time frame, it's impossible to determine if sales were better recently. The evidence shows that the period is ambiguous, so the answer is 'नहीं' (no) based on the lack of clear information.",
+        "evidence": [
+          "synthetic:ambiguous_period"
+        ]
+      },
+      "failure": null,
+      "seconds": 20.899
+    },
+    {
+      "case": "ambiguous_period-kn",
+      "language": "kn",
+      "scenario": "ambiguous_period",
+      "human_review": "pending",
+      "response": {
+        "answer": "ಇತ್ತೀಚೆಗೆ ಮಾರಾಟ ಉತ್ತಮವಾಗಿದೆಯೇ?",
+        "clarification": "The question is ambiguous because it does not specify what 'ಮಾರಾಟ' (sales) refers to. In retail context, 'sales' could mean different things like product sales, revenue, or customer transactions. The evidence provided is labeled as 'synthetic:ambiguous_period', which indicates that the period of time for the sales data is ambiguous. Without more specific information about the type of sales and the time frame, it's impossible to determine if sales are good.",
+        "evidence": [
+          "synthetic:ambiguous_period"
+        ]
+      },
+      "failure": null,
+      "seconds": 20.799
+    }
+  ],
+  "failures": 1
+}

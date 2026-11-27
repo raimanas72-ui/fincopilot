@@ -1,0 +1,42 @@
+{
+  "seed": 230911484,
+  "as_of": "2026-10-23",
+  "transactions_rows": 15000,
+  "purchase_register_rows": 2400,
+  "gstr2b_rows": 2400,
+  "transaction_types": {
+    "expense": 1800,
+    "purchase": 3300,
+    "sale": 8400,
+    "customer_payment": 1200,
+    "supplier_payment": 300
+  },
+  "invoice_scenarios": {
+    "exact": 1920,
+    "normalized": 80,
+    "date_tolerant": 80,
+    "value_mismatch": 70,
+    "fuzzy": 80,
+    "tax_mismatch": 70,
+    "purchase_only": 80
+  },
+  "expected_reconciliation_at_tolerance_1": {
+    "matched": 2160,
+    "purchase_register_only": 80,
+    "gstr2b_only": 80,
+    "value_mismatch": 70,
+    "tax_mismatch": 70,
+    "possible_duplicate": 40
+  },
+  "verified_as_of_2026_10_23": {
+    "october_sales_inr": 6051367.72,
+    "october_costs_inr": 5289941.63,
+    "october_estimated_profit_inr": 761426.09,
+    "customer_dues_inr": 27784116.16,
+    "overdue_inr": 24183126.11,
+    "high_risk_customers": 60,
+    "watch_customers": 30,
+    "good_customers": 30,
+    "first_week_closing_cash_with_10000_opening_inr": -143343.22
+  }
+}

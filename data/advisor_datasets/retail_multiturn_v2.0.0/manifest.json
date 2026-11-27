@@ -1,0 +1,45 @@
+{
+  "version": "2.0.0",
+  "status": "draft; accounting and Hindi/Kannada review pending; no training",
+  "authored_situations": 10,
+  "conversation_structures": 10,
+  "generated_variations": 0,
+  "language_conversations": 30,
+  "quarantined_situations": 3,
+  "by_split": {
+    "train": 12,
+    "validation": 9,
+    "test": 9
+  },
+  "by_language": {
+    "en": 10,
+    "hi": 10,
+    "kn": 10
+  },
+  "by_family": {
+    "affordability": 3,
+    "opening_balance": 3,
+    "customer_dues": 3,
+    "payment_allocation": 3,
+    "delayed_receipts": 3,
+    "margin": 3,
+    "expenses": 3,
+    "period_comparison": 3,
+    "correction": 3,
+    "unsupported": 3
+  },
+  "supervised_steps": {
+    "train": 51,
+    "validation": 36,
+    "test": 36
+  },
+  "prior_test_sha256": "681d197ef8f8a18df077e2bd313ff793263d176aaaaa0bd52a59ece4c38b05e3",
+  "prior_multiturn_sha256": "8943b0e50418997e09586d5bb8a4add5ae9d2f5aa1df124983da1369f01891ae",
+  "sha256": {
+    "train.jsonl": "39e03fdd726aee13d23f223de19eb7d98d05bccf13b882372a9e5d98b2fe6cb1",
+    "validation.jsonl": "56ad30da26d89eef990b73c1c71d72dc5c69af4958cae25a30db01423b2fa115",
+    "test.jsonl": "4358b64c22643184e385e77c77da438fb95943565d629eb4fcad1346f0ff45bc",
+    "conversations.jsonl": "916c39cabc947f28d8682630effb06db8f8eb2f34f65ebc09768f16584479a4b",
+    "quarantine.jsonl": "8c3b99cc0998f0e61fa44be54ab91b6ffc587141fa7f81c3bb0b6107f9e9ef60"
+  }
+}

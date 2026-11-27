@@ -1,0 +1,54 @@
+{
+  "model": "fincopilot-local",
+  "split": "test",
+  "dataset_sha256": "8262ceb910a3293308c1e8f1b7eb508df9001d33598e0eb96c1e8cad57a35c73",
+  "kind": "fictional held-out model outputs; correctness, clarification and evidence require human review",
+  "results": [
+    {
+      "case": "heldout_purchase-en",
+      "language": "en",
+      "scenario": "heldout_purchase",
+      "human_review": "pending",
+      "response": {
+        "answer": "No",
+        "clarification": "The synthetic fact indicates that after purchase, 150 rupees are allocated (evidence: synthetic:d6659496). Since the refrigerator costs 600 rupees, the reserve amount (150 rupees) is insufficient to cover the purchase price. Therefore, you cannot buy a 600 rupee refrigerator and keep your reserve.",
+        "evidence": [
+          "synthetic:d6659496"
+        ]
+      },
+      "failure": null,
+      "seconds": 15.595
+    },
+    {
+      "case": "heldout_purchase-hi",
+      "language": "hi",
+      "scenario": "heldout_purchase",
+      "human_review": "pending",
+      "response": {
+        "answer": "न",
+        "clarification": "The synthetic facts provided indicate that after purchase, 150 is the amount (likely referring to a specific financial metric or condition). However, the question asks about whether 600 rupees can be kept safe as cash after purchasing a fridge. The evidence does not specify any conditions or rules about cash safety after purchase, so it's unclear if 600 rupees can be safely kept. The evidence identifier 'synthetic:d6659496' does not provide sufficient context to confirm or deny the safety of 600 rupees as cash after purchase.",
+        "evidence": [
+          "synthetic:d6659496"
+        ]
+      },
+      "failure": null,
+      "seconds": 22.242
+    },
+    {
+      "case": "heldout_purchase-kn",
+      "language": "kn",
+      "scenario": "heldout_purchase",
+      "human_review": "pending",
+      "response": {
+        "answer": "No",
+        "clarification": "The synthetic fact provided indicates that after purchase, 150 rupees remain. This suggests that the fridge costs more than 600 rupees, so it cannot be purchased with 600 rupees. However, the evidence does not specify the exact cost of the fridge or the total amount available for purchase.",
+        "evidence": [
+          "synthetic:d6659496"
+        ]
+      },
+      "failure": null,
+      "seconds": 14.531
+    }
+  ],
+  "failures": 0
+}

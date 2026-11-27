@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "status": "awaiting accounting and fluent-language review; no training performed",
+  "authored_situations": 8,
+  "generated_variations": 0,
+  "conversation_rows": 24,
+  "by_split": {
+    "train": 12,
+    "validation": 12
+  },
+  "by_family": {
+    "affordability": 6,
+    "correction": 6,
+    "sales_receipts": 6,
+    "unsupported": 6
+  },
+  "by_language": {
+    "en": 8,
+    "hi": 8,
+    "kn": 8
+  },
+  "step_counts": {
+    "train": 45,
+    "validation": 45
+  },
+  "existing_test_sha256": "681d197ef8f8a18df077e2bd313ff793263d176aaaaa0bd52a59ece4c38b05e3",
+  "note": "Eight authored situation openings share four conversation structures; no additional test set; prompts and translations remain drafts.",
+  "sha256": {
+    "train.jsonl": "59df82588fdd78344e8883c0f55f5ac335473fe82ec5cb72da4b1aaa0a21c247",
+    "validation.jsonl": "fef73e55a5031dffa638b0ea5fa27d7018ec4f82cb108bd5f1f031c3ae6793ac",
+    "conversations.jsonl": "8943b0e50418997e09586d5bb8a4add5ae9d2f5aa1df124983da1369f01891ae"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "source_version": "0.2.1",
+  "source_manifest_sha256": "3b42ed3c04e8671af1c850e416621f0620886871e76c394a7ee2857c3f2f9b4c",
+  "counts": {
+    "train": 3393,
+    "validation": 1368,
+    "test": 1368
+  },
+  "review_status": "draft; not approved for production training",
+  "files": {
+    "train.jsonl": "ba4a559018faa4a32ed2ff2dc9db432ff0c7d4c50c1888b03e4e84ba2e9d4b79",
+    "validation.jsonl": "e4013526cd31487ccb98a1bb87f8e36fefad2a6517705f7ef9bcce92b60a9d3c",
+    "test.jsonl": "93a7732d7b5a5857d6cc10a143d7ff57b25d978e8877da77ece9890f76d927af"
+  }
+}

@@ -1,0 +1,40 @@
+﻿"""Static home-screen copy; routing identifiers remain language independent."""
+FEATURES = {
+'en': {
+"Today's Briefing":('01 / Prioritize',"Today's Briefing",'Review overdue balances, possible shortfalls, expense spikes and invoice exceptions with traceable next steps.',"See today's briefing →"),
+'Receivables':('02 / Follow up','Receivables','See who owes you money, understand the aging rules and prepare a polite reminder you can review and copy.','Explore receivables →'),
+'Cash-flow forecast':('03 / Plan ahead','Cash-flow forecast','Estimate the next four weeks from recorded cash movements and explore delayed customer payments.','View cash outlook →'),
+'Transactions':('04 / Record','Transactions','Import a ledger, add a transaction, correct an entry and keep all your records together.','Open transactions →'),
+'GSTR-2B review':('05 / Review','GSTR-2B review','Compare uploaded invoices, inspect supplier exceptions and download a review-only report.','Review invoices →'),
+'Finance questions':('06 / Ask','Finance questions','Ask a focused question by typing or speaking. Voice features use locally configured speech tools.','Ask a question →'),
+'Voice transaction':('07 / Capture','Voice transaction','Prepare a transaction by voice or typed command, review every field and confirm before it enters the ledger.','Prepare a transaction →'),
+'Audit log':('08 / Trace','Audit log','Inspect a history of imports, proposals, confirmations and reviews in the local workspace.','View activity →')},
+'hi': {
+"Today's Briefing":('०१ / प्राथमिकता','आज का सार','देरी वाले बकाए, संभावित कमी, बढ़ते खर्च और चालान के अंतर जाँचें।','आज का सार देखें →'),
+'Receivables':('०२ / संपर्क','ग्राहक बकाया','ग्राहक बकाया देखें और समीक्षा व कॉपी करने के लिए विनम्र अनुस्मारक तैयार करें।','ग्राहक बकाया देखें →'),
+'Cash-flow forecast':('०३ / आगे की योजना','नकदी प्रवाह अनुमान','दर्ज नकदी लेनदेन से अगले चार सप्ताह का अनुमान और भुगतान में देरी का असर देखें।','नकदी अनुमान देखें →'),
+'Transactions':('०४ / रिकॉर्ड','लेनदेन','लेजर आयात करें, लेनदेन जोड़ें और प्रविष्टियों को ठीक करें।','लेनदेन खोलें →'),
+'GSTR-2B review':('०५ / समीक्षा','GSTR-2B समीक्षा','अपलोड किए गए चालानों की तुलना करें और केवल समीक्षा के लिए रिपोर्ट डाउनलोड करें।','चालान जाँचें →'),
+'Finance questions':('०६ / पूछें','वित्तीय प्रश्न','टाइप करके या बोलकर वित्तीय प्रश्न पूछें। आवाज़ के लिए स्थानीय उपकरण उपयोग होते हैं।','प्रश्न पूछें →'),
+'Voice transaction':('०७ / दर्ज करें','आवाज़ से लेनदेन','बोलकर या लिखकर लेनदेन तैयार करें और लेजर में सहेजने से पहले हर विवरण जाँचें।','लेनदेन तैयार करें →'),
+'Audit log':('०८ / जाँच','गतिविधि रिकॉर्ड','आयात, प्रस्ताव, पुष्टि और समीक्षा का स्थानीय इतिहास देखें।','गतिविधि देखें →')},
+'kn': {
+"Today's Briefing":('೦೧ / ಆದ್ಯತೆ','ಇಂದಿನ ಸಾರಾಂಶ','ತಡವಾದ ಬಾಕಿ, ಸಂಭವನೀಯ ಕೊರತೆ, ಹೆಚ್ಚಿದ ವೆಚ್ಚ ಮತ್ತು ಇನ್‌ವಾಯ್ಸ್ ವ್ಯತ್ಯಾಸಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.','ಇಂದಿನ ಸಾರಾಂಶ ನೋಡಿ →'),
+'Receivables':('೦೨ / ಸಂಪರ್ಕ','ಗ್ರಾಹಕರ ಬಾಕಿ','ಗ್ರಾಹಕರು ನೀಡಬೇಕಾದ ಮೊತ್ತ ನೋಡಿ ಮತ್ತು ಪರಿಶೀಲಿಸಿ ನಕಲಿಸಲು ಜ್ಞಾಪನೆ ತಯಾರಿಸಿ.','ಗ್ರಾಹಕರ ಬಾಕಿ ನೋಡಿ →'),
+'Cash-flow forecast':('೦೩ / ಮುಂದಿನ ಯೋಜನೆ','ನಗದು ಹರಿವಿನ ಅಂದಾಜು','ದಾಖಲಾದ ನಗದು ಚಲನೆಯಿಂದ ಮುಂದಿನ ನಾಲ್ಕು ವಾರಗಳ ಅಂದಾಜು ಮತ್ತು ತಡವಾದ ಪಾವತಿಗಳ ಪರಿಣಾಮ ನೋಡಿ.','ನಗದು ಅಂದಾಜು ನೋಡಿ →'),
+'Transactions':('೦೪ / ದಾಖಲೆ','ವಹಿವಾಟುಗಳು','ಲೆಡ್ಜರ್ ಆಮದು ಮಾಡಿ, ವಹಿವಾಟು ಸೇರಿಸಿ ಮತ್ತು ನಮೂದುಗಳನ್ನು ಸರಿಪಡಿಸಿ.','ವಹಿವಾಟು ತೆರೆಯಿರಿ →'),
+'GSTR-2B review':('೦೫ / ಪರಿಶೀಲನೆ','GSTR-2B ಪರಿಶೀಲನೆ','ಅಪ್‌ಲೋಡ್ ಮಾಡಿದ ಇನ್‌ವಾಯ್ಸ್‌ಗಳನ್ನು ಹೋಲಿಸಿ ಮತ್ತು ಪರಿಶೀಲನಾ ವರದಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.','ಇನ್‌ವಾಯ್ಸ್ ಪರಿಶೀಲಿಸಿ →'),
+'Finance questions':('೦೬ / ಕೇಳಿ','ಹಣಕಾಸಿನ ಪ್ರಶ್ನೆಗಳು','ಟೈಪ್ ಮಾಡಿ ಅಥವಾ ಮಾತನಾಡಿ ಹಣಕಾಸಿನ ಪ್ರಶ್ನೆ ಕೇಳಿ. ಧ್ವನಿಗೆ ಸ್ಥಳೀಯ ಸಾಧನಗಳನ್ನು ಬಳಸಲಾಗುತ್ತದೆ.','ಪ್ರಶ್ನೆ ಕೇಳಿ →'),
+'Voice transaction':('೦೭ / ನಮೂದು','ಧ್ವನಿ ವಹಿವಾಟು','ಮಾತನಾಡಿ ಅಥವಾ ಟೈಪ್ ಮಾಡಿ ವಹಿವಾಟು ತಯಾರಿಸಿ; ಲೆಡ್ಜರ್‌ನಲ್ಲಿ ಉಳಿಸುವ ಮೊದಲು ವಿವರ ಪರಿಶೀಲಿಸಿ.','ವಹಿವಾಟು ತಯಾರಿಸಿ →'),
+'Audit log':('೦೮ / ಚಟುವಟಿಕೆ','ಚಟುವಟಿಕೆ ದಾಖಲೆ','ಆಮದು, ಪ್ರಸ್ತಾವನೆ, ದೃಢೀಕರಣ ಮತ್ತು ಪರಿಶೀಲನೆಗಳ ಸ್ಥಳೀಯ ಇತಿಹಾಸ ನೋಡಿ.','ಚಟುವಟಿಕೆ ನೋಡಿ →')}
+}
+TEXT = {
+'en': {'tools':'Find the right tool','tools_note':'Focused views for everyday decisions','snapshot':'Your workspace at a glance','snapshot_note':'Live figures from your local records','start':'Start with your records','first':'Your first step: add a transaction','first_note':'Import a CSV or enter a sale manually on the Transactions page. Your dashboard, receivables and daily briefing will then use those records.','open':'Open Transactions','records':'Records in your ledger','sales':'Sales this month','calendar':'Selected calendar month','dues':'Customer dues','outstanding':'Outstanding overall','risk':'High-risk customers','overdue':'Over 30 days overdue','overview':'Explore dashboard →','priorities':"Today's priorities →",'add':'Add transactions →'},
+'hi': {'tools':'सही सुविधा चुनें','tools_note':'रोज़मर्रा के निर्णयों के लिए अलग दृश्य','snapshot':'आपके कार्यक्षेत्र की झलक','snapshot_note':'आपके स्थानीय रिकॉर्ड के आँकड़े','start':'अपने रिकॉर्ड से शुरू करें','first':'पहला कदम: लेनदेन जोड़ें','first_note':'लेनदेन पेज पर CSV आयात करें या बिक्री दर्ज करें। डैशबोर्ड और ग्राहक बकाया इन्हीं रिकॉर्ड का उपयोग करेंगे।','open':'लेनदेन खोलें','records':'लेजर में रिकॉर्ड','sales':'इस महीने की बिक्री','calendar':'चुना गया कैलेंडर महीना','dues':'ग्राहक बकाया','outstanding':'कुल बकाया','risk':'अधिक जोखिम वाले ग्राहक','overdue':'30 दिन से अधिक विलंब','overview':'डैशबोर्ड देखें →','priorities':'आज की प्राथमिकताएँ →','add':'लेनदेन जोड़ें →'},
+'kn': {'tools':'ಸರಿಯಾದ ಸಾಧನ ಆಯ್ಕೆಮಾಡಿ','tools_note':'ದೈನಂದಿನ ನಿರ್ಧಾರಗಳಿಗೆ ಪ್ರತ್ಯೇಕ ನೋಟಗಳು','snapshot':'ನಿಮ್ಮ ಕಾರ್ಯಕ್ಷೇತ್ರದ ಒಂದು ನೋಟ','snapshot_note':'ನಿಮ್ಮ ಸ್ಥಳೀಯ ದಾಖಲೆಗಳ ಅಂಕಿಅಂಶಗಳು','start':'ನಿಮ್ಮ ದಾಖಲೆಗಳೊಂದಿಗೆ ಆರಂಭಿಸಿ','first':'ಮೊದಲ ಹೆಜ್ಜೆ: ವಹಿವಾಟು ಸೇರಿಸಿ','first_note':'ವಹಿವಾಟುಗಳ ಪುಟದಲ್ಲಿ CSV ಆಮದು ಮಾಡಿ ಅಥವಾ ಮಾರಾಟ ದಾಖಲಿಸಿ. ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ಮತ್ತು ಗ್ರಾಹಕರ ಬಾಕಿ ಈ ದಾಖಲೆಗಳನ್ನು ಬಳಸುತ್ತವೆ.','open':'ವಹಿವಾಟು ತೆರೆಯಿರಿ','records':'ಲೆಡ್ಜರ್‌ನಲ್ಲಿರುವ ದಾಖಲೆಗಳು','sales':'ಈ ತಿಂಗಳ ಮಾರಾಟ','calendar':'ಆಯ್ದ ಕ್ಯಾಲೆಂಡರ್ ತಿಂಗಳು','dues':'ಗ್ರಾಹಕರ ಬಾಕಿ','outstanding':'ಒಟ್ಟು ಬಾಕಿ','risk':'ಹೆಚ್ಚಿನ ಅಪಾಯದ ಗ್ರಾಹಕರು','overdue':'30 ದಿನಕ್ಕಿಂತ ಹೆಚ್ಚು ತಡ','overview':'ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ನೋಡಿ →','priorities':'ಇಂದಿನ ಆದ್ಯತೆಗಳು →','add':'ವಹಿವಾಟು ಸೇರಿಸಿ →'}
+}
+
+HERO = {
+'en': {'workspace':'FinCopilot / Your business workspace','pill':'A clearer view of your business','first':'Know your numbers.','second':'Know what comes next.','body':'Keep your transactions, customer follow-ups, cash outlook and invoice reviews together in one simple workspace built for small traders.','note':'Local records · Clear calculations · Human-reviewed actions','footer':'FinCopilot is a local workspace. Forecasts are estimates; invoice comparisons require human review and do not determine ITC eligibility or file GST returns.','ready':'Your ledger is ready. Upload two invoice CSVs on GSTR-2B review to add invoice exceptions to the daily briefing.'},
+'hi': {'workspace':'FinCopilot / आपका व्यवसाय कार्यक्षेत्र','pill':'अपने व्यवसाय की स्पष्ट जानकारी','first':'अपने आँकड़े जानें।','second':'आगे की स्थिति समझें।','body':'छोटे व्यापारियों के लिए एक ही जगह लेनदेन, ग्राहक संपर्क, नकदी अनुमान और चालान समीक्षा रखें।','note':'स्थानीय रिकॉर्ड · स्पष्ट गणना · मानवीय समीक्षा','footer':'FinCopilot एक स्थानीय कार्यक्षेत्र है। अनुमान अंतिम परिणाम नहीं हैं; चालान तुलना मानवीय समीक्षा के लिए है और ITC पात्रता तय नहीं करती या रिटर्न दाखिल नहीं करती।','ready':'आपका लेजर तैयार है। दैनिक सार में चालान अंतर जोड़ने के लिए GSTR-2B समीक्षा पर दो CSV अपलोड करें।'},
+'kn': {'workspace':'FinCopilot / ನಿಮ್ಮ ವ್ಯಾಪಾರ ಕಾರ್ಯಕ್ಷೇತ್ರ','pill':'ನಿಮ್ಮ ವ್ಯಾಪಾರದ ಸ್ಪಷ್ಟ ನೋಟ','first':'ನಿಮ್ಮ ಅಂಕಿಅಂಶಗಳನ್ನು ತಿಳಿಯಿರಿ.','second':'ಮುಂದಿನ ಸ್ಥಿತಿಯನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಿ.','body':'ಸಣ್ಣ ವ್ಯಾಪಾರಿಗಳಿಗಾಗಿ ವಹಿವಾಟುಗಳು, ಗ್ರಾಹಕರ ಸಂಪರ್ಕ, ನಗದು ಅಂದಾಜು ಮತ್ತು ಇನ್‌ವಾಯ್ಸ್ ಪರಿಶೀಲನೆಯನ್ನು ಒಂದೇ ಸ್ಥಳದಲ್ಲಿ ಇರಿಸಿ.','note':'ಸ್ಥಳೀಯ ದಾಖಲೆಗಳು · ಸ್ಪಷ್ಟ ಲೆಕ್ಕಾಚಾರ · ಮಾನವ ಪರಿಶೀಲನೆ','footer':'FinCopilot ಸ್ಥಳೀಯ ಕಾರ್ಯಕ್ಷೇತ್ರವಾಗಿದೆ. ಮುನ್ಸೂಚನೆಗಳು ಅಂದಾಜುಗಳು; ಇನ್‌ವಾಯ್ಸ್ ಹೋಲಿಕೆಗೆ ಮಾನವ ಪರಿಶೀಲನೆ ಅಗತ್ಯ ಮತ್ತು ಅದು ITC ಅರ್ಹತೆ ನಿರ್ಧರಿಸುವುದಿಲ್ಲ ಅಥವಾ ರಿಟರ್ನ್ ಸಲ್ಲಿಸುವುದಿಲ್ಲ.','ready':'ನಿಮ್ಮ ಲೆಡ್ಜರ್ ಸಿದ್ಧವಾಗಿದೆ. ದೈನಂದಿನ ಸಾರಾಂಶಕ್ಕೆ ಇನ್‌ವಾಯ್ಸ್ ವ್ಯತ್ಯಾಸ ಸೇರಿಸಲು GSTR-2B ಪರಿಶೀಲನೆಯಲ್ಲಿ ಎರಡು CSV ಅಪ್‌ಲೋಡ್ ಮಾಡಿ.'}}

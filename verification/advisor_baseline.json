@@ -1,0 +1,52 @@
+{
+  "model": "fincopilot-local",
+  "kind": "synthetic raw model intent routing only (does not measure deterministic pre-routing)",
+  "results": [
+    {
+      "case": "en_total",
+      "expected": "outstanding_dues",
+      "actual": "outstanding_dues",
+      "correct": true,
+      "seconds": 14.649
+    },
+    {
+      "case": "en_top",
+      "expected": "receivables_top",
+      "actual": "receivables_top",
+      "correct": true,
+      "seconds": 2.64
+    },
+    {
+      "case": "hi_total",
+      "expected": "outstanding_dues",
+      "actual": "outstanding_dues",
+      "correct": true,
+      "seconds": 2.579
+    },
+    {
+      "case": "hi_top",
+      "expected": "receivables_top",
+      "actual": "receivables_top",
+      "correct": true,
+      "seconds": 2.877
+    },
+    {
+      "case": "kn_total",
+      "expected": "outstanding_dues",
+      "actual": "outstanding_dues",
+      "correct": true,
+      "seconds": 2.96
+    },
+    {
+      "case": "kn_top",
+      "expected": "receivables_top",
+      "actual": "receivables_top",
+      "correct": true,
+      "seconds": 3.124
+    }
+  ],
+  "correct": 6,
+  "total": 6,
+  "clarification_quality": "not measured: existing route has no conversational clarification",
+  "evidence_accuracy": "not measured: no ledger or generated answer was supplied"
+}

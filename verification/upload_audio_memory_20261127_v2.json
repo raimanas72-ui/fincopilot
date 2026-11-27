@@ -1,0 +1,16 @@
+{
+  "scope": "synthetic WAV validation only; maximum permitted bytes, no speech model inference",
+  "input_bytes_per_file": 8388608,
+  "input_file_count": 1,
+  "rows": null,
+  "validated_audio_bytes": 8388608,
+  "max_field_characters": null,
+  "elapsed_seconds": 0.004,
+  "baseline_process_working_set_bytes": 100122624,
+  "sampled_peak_process_working_set_bytes": 100225024,
+  "sampled_peak_increase_bytes": 102400,
+  "python_tracemalloc_peak_bytes": 8391405,
+  "sample_interval_seconds": 0.01,
+  "sample_count": 2,
+  "limitations": "Working set is sampled and may miss brief peaks; tracemalloc excludes native allocations. This is one constructed input and not a worst-case CPU or memory guarantee."
+}

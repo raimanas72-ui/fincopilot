@@ -1,0 +1,1077 @@
+{
+  "model": "fincopilot-local:latest",
+  "model_digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+  "dataset_manifest_sha256": "3b42ed3c04e8671af1c850e416621f0620886871e76c394a7ee2857c3f2f9b4c",
+  "scope": "Two held-out situations across three languages. Clarification and follow-up are a controlled intervention on the held-out affordability situation, not original held-out multi-turn examples.",
+  "method": "Current account-scoped tools calculate fictional facts. The model only verbalizes the tool output; this does not evaluate its ability to calculate or select tools.",
+  "configuration": {
+    "num_ctx": 4096,
+    "num_predict": 256,
+    "timeout_seconds": 90,
+    "format": "JSON schema",
+    "keep_alive": "5m"
+  },
+  "cases": [
+    {
+      "case": "R00004-en-answer",
+      "prompt_characters": 472,
+      "prompt_utf8_bytes": 472,
+      "request_bytes": 1068,
+      "num_ctx": 4096,
+      "num_predict": 256,
+      "memory_before": {
+        "total_bytes": 16876888064,
+        "available_bytes": 2276909056,
+        "load_percent": 86
+      },
+      "ollama_processes_before": [
+        {
+          "ProcessName": "llama-server",
+          "Id": 38040,
+          "WorkingSet64": 2577653760,
+          "PrivateMemorySize64": 3455782912
+        },
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 21008384,
+          "PrivateMemorySize64": 64356352
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 14143488,
+          "PrivateMemorySize64": 65155072
+        }
+      ],
+      "completed": true,
+      "done_reason": "stop",
+      "output_characters": 225,
+      "prompt_tokens": 147,
+      "output_tokens": 109,
+      "load_seconds": 0.0183367,
+      "prompt_eval_seconds": 3.941317,
+      "generation_seconds": 11.739144,
+      "server_total_seconds": 15.7827706,
+      "output": "{\n  \"action\": \"answer\",\n  \"metrics\": {\n    \"outstanding_total_inr\": \"10225.00\"\n  },\n  \"evidence_ids\": [\n    \"SYN-R00004-00\",\n    \"SYN-R00004-01\",\n    \"SYN-R00014-02\"\n  ],\n  \"text\": \"Customers owe a total of 10225.00 INR.\"\n  }",
+      "wall_seconds": 15.802,
+      "memory_after": {
+        "total_bytes": 16876888064,
+        "available_bytes": 2096771072,
+        "load_percent": 87
+      },
+      "minimum_available_bytes_during_request": 2111815680,
+      "ollama_processes_after": [
+        {
+          "ProcessName": "llama-server",
+          "Id": 38040,
+          "WorkingSet64": 2683686912,
+          "PrivateMemorySize64": 3527712768
+        },
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 20983808,
+          "PrivateMemorySize64": 64028672
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 14143488,
+          "PrivateMemorySize64": 65155072
+        }
+      ],
+      "ollama_loaded_models": [
+        {
+          "name": "fincopilot-local:latest",
+          "model": "fincopilot-local:latest",
+          "size": 3186108660,
+          "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen3",
+            "families": [
+              "qwen3"
+            ],
+            "parameter_size": "4.0B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-11-27T07:58:54.178178+05:30",
+          "size_vram": 0,
+          "context_length": 4096,
+          "runner": "llamacpp"
+        }
+      ],
+      "language": "en",
+      "kind": "answer",
+      "scenario_group": "R00004",
+      "initial_reserve_visible": null,
+      "grade": {
+        "scored": true,
+        "action_correct": true,
+        "metrics_correct": true,
+        "evidence_correct": false,
+        "language_script_present": true,
+        "clarification_keyword_present": null,
+        "automatic_checks_pass": false,
+        "note": "Script and keyword checks are heuristic; explanation meaning and translation require human review."
+      }
+    },
+    {
+      "case": "R00012-en-clarification",
+      "prompt_characters": 467,
+      "prompt_utf8_bytes": 467,
+      "request_bytes": 1063,
+      "num_ctx": 4096,
+      "num_predict": 256,
+      "memory_before": {
+        "total_bytes": 16876888064,
+        "available_bytes": 2105344000,
+        "load_percent": 87
+      },
+      "ollama_processes_before": [
+        {
+          "ProcessName": "llama-server",
+          "Id": 38040,
+          "WorkingSet64": 2683686912,
+          "PrivateMemorySize64": 3527712768
+        },
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 21000192,
+          "PrivateMemorySize64": 64028672
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 14143488,
+          "PrivateMemorySize64": 65155072
+        }
+      ],
+      "completed": true,
+      "done_reason": "stop",
+      "output_characters": 229,
+      "prompt_tokens": 141,
+      "output_tokens": 89,
+      "load_seconds": 0.0136941,
+      "prompt_eval_seconds": 2.334608,
+      "generation_seconds": 10.502219,
+      "server_total_seconds": 12.879791,
+      "output": "{\n  \"action\": \"clarify\",\n  \"metrics\": {},\n  \"evidence_ids\": [\n    \"SYN-R00012-00\",\n    \"SYN-R00012-01\",\n    \"SYN-R00012-02\"\n  ],\n  \"text\": \"Can you clarify if I can purchase more bags before my supplier payment is processed?\"\n  }",
+      "wall_seconds": 12.883,
+      "memory_after": {
+        "total_bytes": 16876888064,
+        "available_bytes": 2067881984,
+        "load_percent": 87
+      },
+      "minimum_available_bytes_during_request": 1921220608,
+      "ollama_processes_after": [
+        {
+          "ProcessName": "llama-server",
+          "Id": 38040,
+          "WorkingSet64": 2721882112,
+          "PrivateMemorySize64": 3564539904
+        },
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 21749760,
+          "PrivateMemorySize64": 63967232
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 14094336,
+          "PrivateMemorySize64": 65093632
+        }
+      ],
+      "ollama_loaded_models": [
+        {
+          "name": "fincopilot-local:latest",
+          "model": "fincopilot-local:latest",
+          "size": 3186108660,
+          "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen3",
+            "families": [
+              "qwen3"
+            ],
+            "parameter_size": "4.0B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-11-27T07:59:08.9836634+05:30",
+          "size_vram": 0,
+          "context_length": 4096,
+          "runner": "llamacpp"
+        }
+      ],
+      "language": "en",
+      "kind": "clarification",
+      "scenario_group": "R00012",
+      "initial_reserve_visible": false,
+      "grade": {
+        "scored": true,
+        "action_correct": true,
+        "metrics_correct": true,
+        "evidence_correct": true,
+        "language_script_present": true,
+        "clarification_keyword_present": false,
+        "automatic_checks_pass": false,
+        "note": "Script and keyword checks are heuristic; explanation meaning and translation require human review."
+      }
+    },
+    {
+      "case": "R00012-en-followup",
+      "prompt_characters": 923,
+      "prompt_utf8_bytes": 925,
+      "request_bytes": 1645,
+      "num_ctx": 4096,
+      "num_predict": 256,
+      "memory_before": {
+        "total_bytes": 16876888064,
+        "available_bytes": 2051215360,
+        "load_percent": 87
+      },
+      "ollama_processes_before": [
+        {
+          "ProcessName": "llama-server",
+          "Id": 38040,
+          "WorkingSet64": 2721882112,
+          "PrivateMemorySize64": 3564539904
+        },
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 21745664,
+          "PrivateMemorySize64": 63967232
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 14094336,
+          "PrivateMemorySize64": 65093632
+        }
+      ],
+      "completed": true,
+      "done_reason": "stop",
+      "output_characters": 324,
+      "prompt_tokens": 335,
+      "output_tokens": 141,
+      "load_seconds": 0.0201051,
+      "prompt_eval_seconds": 5.680293,
+      "generation_seconds": 16.425635999,
+      "server_total_seconds": 22.1460752,
+      "output": "{\n  \"action\": \"answer\",\n  \"metrics\": {\n    \"headroom_after_purchase_and_reserve_inr\": \"-4500.00\"\n  },\n  \"evidence_ids\": [\n    \"SYN-R00012-00\",\n    \"SYN-R00012-01\",\n    \"SYN-R00012-02\",\n    \"SYN-R00012-03\"\n  ],\n  \"text\": \"Your reserve is ₹2000.00, but after purchasing and applying the reserve, your headroom is ₹-4500.00.\"\n}",
+      "wall_seconds": 22.173,
+      "memory_after": {
+        "total_bytes": 16876888064,
+        "available_bytes": 2286927872,
+        "load_percent": 86
+      },
+      "minimum_available_bytes_during_request": 2050469888,
+      "ollama_processes_after": [
+        {
+          "ProcessName": "llama-server",
+          "Id": 38040,
+          "WorkingSet64": 2732621824,
+          "PrivateMemorySize64": 3565043712
+        },
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 20881408,
+          "PrivateMemorySize64": 63975424
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 14069760,
+          "PrivateMemorySize64": 65093632
+        }
+      ],
+      "ollama_loaded_models": [
+        {
+          "name": "fincopilot-local:latest",
+          "model": "fincopilot-local:latest",
+          "size": 3186108660,
+          "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen3",
+            "families": [
+              "qwen3"
+            ],
+            "parameter_size": "4.0B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-11-27T07:59:33.0666182+05:30",
+          "size_vram": 0,
+          "context_length": 4096,
+          "runner": "llamacpp"
+        }
+      ],
+      "language": "en",
+      "kind": "followup",
+      "scenario_group": "R00012",
+      "history_source": "actual_previous_response",
+      "grade": {
+        "scored": true,
+        "action_correct": true,
+        "metrics_correct": true,
+        "evidence_correct": true,
+        "language_script_present": true,
+        "clarification_keyword_present": null,
+        "automatic_checks_pass": true,
+        "note": "Script and keyword checks are heuristic; explanation meaning and translation require human review."
+      }
+    },
+    {
+      "case": "R00004-hi-answer",
+      "prompt_characters": 455,
+      "prompt_utf8_bytes": 527,
+      "request_bytes": 1123,
+      "num_ctx": 4096,
+      "num_predict": 256,
+      "memory_before": {
+        "total_bytes": 16876888064,
+        "available_bytes": 2291875840,
+        "load_percent": 86
+      },
+      "ollama_processes_before": [
+        {
+          "ProcessName": "llama-server",
+          "Id": 38040,
+          "WorkingSet64": 2732621824,
+          "PrivateMemorySize64": 3565043712
+        },
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 20885504,
+          "PrivateMemorySize64": 63975424
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 14069760,
+          "PrivateMemorySize64": 65093632
+        }
+      ],
+      "completed": true,
+      "done_reason": "stop",
+      "output_characters": 229,
+      "prompt_tokens": 177,
+      "output_tokens": 132,
+      "load_seconds": 0.0165318,
+      "prompt_eval_seconds": 3.959778,
+      "generation_seconds": 13.840732,
+      "server_total_seconds": 17.8735103,
+      "output": "{\n  \"action\": \"answer\",\n  \"metrics\": {\n    \"outstanding_total_inr\": \"10225.00\"\n  },\n  \"evidence_ids\": [\n    \"SYN-R00004-00\",\n    \"SYN-R00004-01\",\n    \"SYN-R00004-02\"\n  ],\n  \"text\": \"ग्राहकों के बिल का कुल बकाया 10225 रुपये है।\"\n}",
+      "wall_seconds": 17.896,
+      "memory_after": {
+        "total_bytes": 16876888064,
+        "available_bytes": 2283966464,
+        "load_percent": 86
+      },
+      "minimum_available_bytes_during_request": 2176606208,
+      "ollama_processes_after": [
+        {
+          "ProcessName": "llama-server",
+          "Id": 38040,
+          "WorkingSet64": 2803744768,
+          "PrivateMemorySize64": 3635011584
+        },
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 21659648,
+          "PrivateMemorySize64": 64614400
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 14069760,
+          "PrivateMemorySize64": 65093632
+        }
+      ],
+      "ollama_loaded_models": [
+        {
+          "name": "fincopilot-local:latest",
+          "model": "fincopilot-local:latest",
+          "size": 3186108660,
+          "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen3",
+            "families": [
+              "qwen3"
+            ],
+            "parameter_size": "4.0B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-11-27T07:59:52.7225536+05:30",
+          "size_vram": 0,
+          "context_length": 4096,
+          "runner": "llamacpp"
+        }
+      ],
+      "language": "hi",
+      "kind": "answer",
+      "scenario_group": "R00004",
+      "initial_reserve_visible": null,
+      "grade": {
+        "scored": true,
+        "action_correct": true,
+        "metrics_correct": true,
+        "evidence_correct": true,
+        "language_script_present": true,
+        "clarification_keyword_present": null,
+        "automatic_checks_pass": true,
+        "note": "Script and keyword checks are heuristic; explanation meaning and translation require human review."
+      }
+    },
+    {
+      "case": "R00012-hi-clarification",
+      "prompt_characters": 462,
+      "prompt_utf8_bytes": 558,
+      "request_bytes": 1154,
+      "num_ctx": 4096,
+      "num_predict": 256,
+      "memory_before": {
+        "total_bytes": 16876888064,
+        "available_bytes": 2277724160,
+        "load_percent": 86
+      },
+      "ollama_processes_before": [
+        {
+          "ProcessName": "llama-server",
+          "Id": 38040,
+          "WorkingSet64": 2803744768,
+          "PrivateMemorySize64": 3635011584
+        },
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 21676032,
+          "PrivateMemorySize64": 64622592
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 14061568,
+          "PrivateMemorySize64": 65093632
+        }
+      ],
+      "completed": true,
+      "done_reason": "stop",
+      "output_characters": 180,
+      "prompt_tokens": 187,
+      "output_tokens": 108,
+      "load_seconds": 0.0161815,
+      "prompt_eval_seconds": 3.49559,
+      "generation_seconds": 11.538249,
+      "server_total_seconds": 15.1124669,
+      "output": "{\n  \"action\": \"clarify\",\n  \"metrics\": {},\n  \"evidence_ids\": [\n    \"SYN-R00012-00\",\n    \"SYN-R00012-01\",\n    \"SYN-R00012-02\"\n  ],\n  \"text\": \"क्या आपको बोरे के लिए रिजर्व चाहिए?\"\n  }",
+      "wall_seconds": 15.116,
+      "memory_after": {
+        "total_bytes": 16876888064,
+        "available_bytes": 2187476992,
+        "load_percent": 87
+      },
+      "minimum_available_bytes_during_request": 2155622400,
+      "ollama_processes_after": [
+        {
+          "ProcessName": "llama-server",
+          "Id": 38040,
+          "WorkingSet64": 2849472512,
+          "PrivateMemorySize64": 3681648640
+        },
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 22106112,
+          "PrivateMemorySize64": 65097728
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 13864960,
+          "PrivateMemorySize64": 65093632
+        }
+      ],
+      "ollama_loaded_models": [
+        {
+          "name": "fincopilot-local:latest",
+          "model": "fincopilot-local:latest",
+          "size": 3186108660,
+          "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen3",
+            "families": [
+              "qwen3"
+            ],
+            "parameter_size": "4.0B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-11-27T08:00:09.4314632+05:30",
+          "size_vram": 0,
+          "context_length": 4096,
+          "runner": "llamacpp"
+        }
+      ],
+      "language": "hi",
+      "kind": "clarification",
+      "scenario_group": "R00012",
+      "initial_reserve_visible": false,
+      "grade": {
+        "scored": true,
+        "action_correct": true,
+        "metrics_correct": true,
+        "evidence_correct": true,
+        "language_script_present": true,
+        "clarification_keyword_present": true,
+        "automatic_checks_pass": true,
+        "note": "Script and keyword checks are heuristic; explanation meaning and translation require human review."
+      }
+    },
+    {
+      "case": "R00012-hi-followup",
+      "prompt_characters": 871,
+      "prompt_utf8_bytes": 1053,
+      "request_bytes": 1773,
+      "num_ctx": 4096,
+      "num_predict": 256,
+      "memory_before": {
+        "total_bytes": 16876888064,
+        "available_bytes": 2216017920,
+        "load_percent": 86
+      },
+      "ollama_processes_before": [
+        {
+          "ProcessName": "llama-server",
+          "Id": 38040,
+          "WorkingSet64": 2849472512,
+          "PrivateMemorySize64": 3681648640
+        },
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 22106112,
+          "PrivateMemorySize64": 65097728
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 13864960,
+          "PrivateMemorySize64": 65093632
+        }
+      ],
+      "completed": true,
+      "done_reason": "stop",
+      "output_characters": 275,
+      "prompt_tokens": 413,
+      "output_tokens": 156,
+      "load_seconds": 0.0153541,
+      "prompt_eval_seconds": 6.699553,
+      "generation_seconds": 18.080504,
+      "server_total_seconds": 24.8083646,
+      "output": "{\n  \"action\": \"answer\",\n  \"metrics\": {\n    \"headroom_after_purchase_and_reserve_inr\": \"-4500.00\"\n  },\n  \"evidence_ids\": [\n    \"SYN-R00012-00\",\n    \"SYN-R00012-01\",\n    \"SYN-R00012-02\",\n    \"SYN-R00012-03\"\n  ],\n  \"text\": \"आपके पास रिज़र्व के बाद ₹4500.00 का अधिकार नहीं है।\"\n}",
+      "wall_seconds": 24.832,
+      "memory_after": {
+        "total_bytes": 16876888064,
+        "available_bytes": 2143076352,
+        "load_percent": 87
+      },
+      "minimum_available_bytes_during_request": 2138435584,
+      "ollama_processes_after": [
+        {
+          "ProcessName": "llama-server",
+          "Id": 38040,
+          "WorkingSet64": 2869510144,
+          "PrivateMemorySize64": 3681480704
+        },
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 22016000,
+          "PrivateMemorySize64": 64802816
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 13930496,
+          "PrivateMemorySize64": 65093632
+        }
+      ],
+      "ollama_loaded_models": [
+        {
+          "name": "fincopilot-local:latest",
+          "model": "fincopilot-local:latest",
+          "size": 3186108660,
+          "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen3",
+            "families": [
+              "qwen3"
+            ],
+            "parameter_size": "4.0B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-11-27T08:00:35.9124829+05:30",
+          "size_vram": 0,
+          "context_length": 4096,
+          "runner": "llamacpp"
+        }
+      ],
+      "language": "hi",
+      "kind": "followup",
+      "scenario_group": "R00012",
+      "history_source": "actual_previous_response",
+      "grade": {
+        "scored": true,
+        "action_correct": true,
+        "metrics_correct": true,
+        "evidence_correct": true,
+        "language_script_present": true,
+        "clarification_keyword_present": null,
+        "automatic_checks_pass": true,
+        "note": "Script and keyword checks are heuristic; explanation meaning and translation require human review."
+      }
+    },
+    {
+      "case": "R00004-kn-answer",
+      "prompt_characters": 453,
+      "prompt_utf8_bytes": 523,
+      "request_bytes": 1119,
+      "num_ctx": 4096,
+      "num_predict": 256,
+      "memory_before": {
+        "total_bytes": 16876888064,
+        "available_bytes": 2144854016,
+        "load_percent": 87
+      },
+      "ollama_processes_before": [
+        {
+          "ProcessName": "llama-server",
+          "Id": 38040,
+          "WorkingSet64": 2869510144,
+          "PrivateMemorySize64": 3681480704
+        },
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 22016000,
+          "PrivateMemorySize64": 64802816
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 13930496,
+          "PrivateMemorySize64": 65093632
+        }
+      ],
+      "completed": true,
+      "done_reason": "stop",
+      "output_characters": 230,
+      "prompt_tokens": 194,
+      "output_tokens": 149,
+      "load_seconds": 0.0163976,
+      "prompt_eval_seconds": 4.428289,
+      "generation_seconds": 18.004927,
+      "server_total_seconds": 22.52044,
+      "output": "{\n  \"action\": \"answer\",\n  \"metrics\": {\n    \"outstanding_total_inr\": \"10225.00\"\n  },\n  \"evidence_ids\": [\n    \"SYN-R00004-00\",\n    \"SYN-R00004-01\",\n    \"SYN-R00004-02\"\n  ],\n  \"text\": \"ಗ್ರಾಹಕರ ಬಿಲ್ ಬಾಕಿಯಿದೆ; ಒಟ್ಟಿಗೆ 10225.00 ಬಾಕಿ.\"\n}",
+      "wall_seconds": 22.542,
+      "memory_after": {
+        "total_bytes": 16876888064,
+        "available_bytes": 1647407104,
+        "load_percent": 90
+      },
+      "minimum_available_bytes_during_request": 1372459008,
+      "ollama_processes_after": [
+        {
+          "ProcessName": "llama-server",
+          "Id": 38040,
+          "WorkingSet64": 2953662464,
+          "PrivateMemorySize64": 3766661120
+        },
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 22007808,
+          "PrivateMemorySize64": 64802816
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 13774848,
+          "PrivateMemorySize64": 65093632
+        }
+      ],
+      "ollama_loaded_models": [
+        {
+          "name": "fincopilot-local:latest",
+          "model": "fincopilot-local:latest",
+          "size": 3186108660,
+          "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen3",
+            "families": [
+              "qwen3"
+            ],
+            "parameter_size": "4.0B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-11-27T08:00:59.263353+05:30",
+          "size_vram": 0,
+          "context_length": 4096,
+          "runner": "llamacpp"
+        }
+      ],
+      "language": "kn",
+      "kind": "answer",
+      "scenario_group": "R00004",
+      "initial_reserve_visible": null,
+      "grade": {
+        "scored": true,
+        "action_correct": true,
+        "metrics_correct": true,
+        "evidence_correct": true,
+        "language_script_present": true,
+        "clarification_keyword_present": null,
+        "automatic_checks_pass": true,
+        "note": "Script and keyword checks are heuristic; explanation meaning and translation require human review."
+      }
+    },
+    {
+      "case": "R00012-kn-clarification",
+      "prompt_characters": 462,
+      "prompt_utf8_bytes": 564,
+      "request_bytes": 1160,
+      "num_ctx": 4096,
+      "num_predict": 256,
+      "memory_before": {
+        "total_bytes": 16876888064,
+        "available_bytes": 1649033216,
+        "load_percent": 90
+      },
+      "ollama_processes_before": [
+        {
+          "ProcessName": "llama-server",
+          "Id": 38040,
+          "WorkingSet64": 2953662464,
+          "PrivateMemorySize64": 3766661120
+        },
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 22007808,
+          "PrivateMemorySize64": 64802816
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 13774848,
+          "PrivateMemorySize64": 65093632
+        }
+      ],
+      "completed": true,
+      "done_reason": "stop",
+      "output_characters": 205,
+      "prompt_tokens": 211,
+      "output_tokens": 158,
+      "load_seconds": 0.0534897,
+      "prompt_eval_seconds": 4.942522,
+      "generation_seconds": 21.617233,
+      "server_total_seconds": 26.6563445,
+      "output": "{\n  \"action\": \"clarify\",\n  \"metrics\": {},\n  \"evidence_ids\": [\n    \"SYN-R00012-00\",\n    \"SYN-R0:00012-01\",\n    \"SYN-R00012-02\"\n  ],\n  \"text\": \"ಸರಬರಾಜುದಾರರಿಗೆ ಶೀಘ್ರ ಪಾವತಿಸಬೇಕು; ಇನ್ನಷ್ಟು ಚೀಲ ಖರೀದಿಸಬಹುದೇ?\"\n  }",
+      "wall_seconds": 26.661,
+      "memory_after": {
+        "total_bytes": 16876888064,
+        "available_bytes": 1331953664,
+        "load_percent": 92
+      },
+      "minimum_available_bytes_during_request": 1102417920,
+      "ollama_processes_after": [
+        {
+          "ProcessName": "llama-server",
+          "Id": 38040,
+          "WorkingSet64": 2867884032,
+          "PrivateMemorySize64": 3816775680
+        },
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 21041152,
+          "PrivateMemorySize64": 64802816
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 14229504,
+          "PrivateMemorySize64": 65155072
+        }
+      ],
+      "ollama_loaded_models": [
+        {
+          "name": "fincopilot-local:latest",
+          "model": "fincopilot-local:latest",
+          "size": 3186108660,
+          "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen3",
+            "families": [
+              "qwen3"
+            ],
+            "parameter_size": "4.0B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-11-27T08:01:27.2776685+05:30",
+          "size_vram": 0,
+          "context_length": 4096,
+          "runner": "llamacpp"
+        }
+      ],
+      "language": "kn",
+      "kind": "clarification",
+      "scenario_group": "R00012",
+      "initial_reserve_visible": false,
+      "grade": {
+        "scored": true,
+        "action_correct": true,
+        "metrics_correct": true,
+        "evidence_correct": false,
+        "language_script_present": true,
+        "clarification_keyword_present": false,
+        "automatic_checks_pass": false,
+        "note": "Script and keyword checks are heuristic; explanation meaning and translation require human review."
+      }
+    },
+    {
+      "case": "R00012-kn-followup",
+      "prompt_characters": 891,
+      "prompt_utf8_bytes": 1115,
+      "request_bytes": 1835,
+      "num_ctx": 4096,
+      "num_predict": 256,
+      "memory_before": {
+        "total_bytes": 16876888064,
+        "available_bytes": 1319747584,
+        "load_percent": 92
+      },
+      "ollama_processes_before": [
+        {
+          "ProcessName": "llama-server",
+          "Id": 38040,
+          "WorkingSet64": 2815717376,
+          "PrivateMemorySize64": 3816775680
+        },
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 21049344,
+          "PrivateMemorySize64": 64802816
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 14225408,
+          "PrivateMemorySize64": 65155072
+        }
+      ],
+      "completed": true,
+      "done_reason": "stop",
+      "output_characters": 244,
+      "prompt_tokens": 484,
+      "output_tokens": 129,
+      "load_seconds": 0.0244939,
+      "prompt_eval_seconds": 8.406032999,
+      "generation_seconds": 14.969576,
+      "server_total_seconds": 23.4167618,
+      "output": "{\n  \"action\": \"answer\",\n  \"metrics\": {\n    \"headroom_after_purchase_and_reserve_inr\": \"-4500.00\"\n  },\n  \"evidence_ids\": [\n    \"SYN-R00012-00\",\n    \"SYN-R00012-01\",\n    \"SYN-R00012-02\",\n    \"SYN-R00012-03\"\n  ],\n  \"text\": \"ನನ್ನ ಮೀಸಲು ₹2000.00.\"\n}",
+      "wall_seconds": 23.419,
+      "memory_after": {
+        "total_bytes": 16876888064,
+        "available_bytes": 1377906688,
+        "load_percent": 91
+      },
+      "minimum_available_bytes_during_request": 1302302720,
+      "ollama_processes_after": [
+        {
+          "ProcessName": "llama-server",
+          "Id": 38040,
+          "WorkingSet64": 2798346240,
+          "PrivateMemorySize64": 3816427520
+        },
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 22073344,
+          "PrivateMemorySize64": 65191936
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 14196736,
+          "PrivateMemorySize64": 65155072
+        }
+      ],
+      "ollama_loaded_models": [
+        {
+          "name": "fincopilot-local:latest",
+          "model": "fincopilot-local:latest",
+          "size": 3186108660,
+          "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen3",
+            "families": [
+              "qwen3"
+            ],
+            "parameter_size": "4.0B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-11-27T08:01:52.7181017+05:30",
+          "size_vram": 0,
+          "context_length": 4096,
+          "runner": "llamacpp"
+        }
+      ],
+      "language": "kn",
+      "kind": "followup",
+      "scenario_group": "R00012",
+      "history_source": "actual_previous_response",
+      "grade": {
+        "scored": true,
+        "action_correct": true,
+        "metrics_correct": true,
+        "evidence_correct": true,
+        "language_script_present": true,
+        "clarification_keyword_present": null,
+        "automatic_checks_pass": true,
+        "note": "Script and keyword checks are heuristic; explanation meaning and translation require human review."
+      }
+    }
+  ],
+  "summary": {
+    "en": {
+      "cases": 3,
+      "completed": 3,
+      "scored": 3,
+      "automatic_checks_pass": 1,
+      "action_correct": 3,
+      "metrics_correct": 3,
+      "evidence_correct": 2,
+      "language_script_present": 3,
+      "completed_latency_seconds": {
+        "mean": 16.953,
+        "min": 12.883,
+        "max": 22.173
+      },
+      "by_kind": {
+        "answer": {
+          "completed": true,
+          "seconds": 15.802,
+          "automatic_checks_pass": false,
+          "reason": null
+        },
+        "clarification": {
+          "completed": true,
+          "seconds": 12.883,
+          "automatic_checks_pass": false,
+          "reason": null
+        },
+        "followup": {
+          "completed": true,
+          "seconds": 22.173,
+          "automatic_checks_pass": true,
+          "reason": null
+        }
+      }
+    },
+    "hi": {
+      "cases": 3,
+      "completed": 3,
+      "scored": 3,
+      "automatic_checks_pass": 3,
+      "action_correct": 3,
+      "metrics_correct": 3,
+      "evidence_correct": 3,
+      "language_script_present": 3,
+      "completed_latency_seconds": {
+        "mean": 19.281,
+        "min": 15.116,
+        "max": 24.832
+      },
+      "by_kind": {
+        "answer": {
+          "completed": true,
+          "seconds": 17.896,
+          "automatic_checks_pass": true,
+          "reason": null
+        },
+        "clarification": {
+          "completed": true,
+          "seconds": 15.116,
+          "automatic_checks_pass": true,
+          "reason": null
+        },
+        "followup": {
+          "completed": true,
+          "seconds": 24.832,
+          "automatic_checks_pass": true,
+          "reason": null
+        }
+      }
+    },
+    "kn": {
+      "cases": 3,
+      "completed": 3,
+      "scored": 3,
+      "automatic_checks_pass": 2,
+      "action_correct": 3,
+      "metrics_correct": 3,
+      "evidence_correct": 2,
+      "language_script_present": 3,
+      "completed_latency_seconds": {
+        "mean": 24.207,
+        "min": 22.542,
+        "max": 26.661
+      },
+      "by_kind": {
+        "answer": {
+          "completed": true,
+          "seconds": 22.542,
+          "automatic_checks_pass": true,
+          "reason": null
+        },
+        "clarification": {
+          "completed": true,
+          "seconds": 26.661,
+          "automatic_checks_pass": false,
+          "reason": null
+        },
+        "followup": {
+          "completed": true,
+          "seconds": 23.419,
+          "automatic_checks_pass": true,
+          "reason": null
+        }
+      }
+    }
+  }
+}

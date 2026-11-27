@@ -1,0 +1,222 @@
+{
+  "version": "0.2.1",
+  "rows": 5544,
+  "scenario_groups": 1848,
+  "counts": {
+    "source": {
+      "authored_seed": 144,
+      "generated_from_authored_template": 5400
+    },
+    "family": {
+      "dues": 462,
+      "sales_vs_cash": 462,
+      "affordability": 462,
+      "allocation": 462,
+      "discount": 462,
+      "period_compare": 462,
+      "expenses": 462,
+      "profit": 462,
+      "late_receipts": 462,
+      "supplier_due": 462,
+      "cash_runway": 462,
+      "duplicates": 462
+    },
+    "language": {
+      "en": 1848,
+      "hi": 1848,
+      "kn": 1848
+    },
+    "split": {
+      "train": 2808,
+      "validation": 1368,
+      "test": 1368
+    },
+    "action": {
+      "answer": 5313,
+      "clarify": 231
+    },
+    "initial_action": {
+      "answer": 4728,
+      "clarify": 816
+    },
+    "turns": {
+      "single_turn": 4959,
+      "multi_turn": 585
+    },
+    "tools": {
+      "read_only_dues": 462,
+      "read_only_sales_vs_cash": 462,
+      "read_only_affordability": 462,
+      "read_only_allocation": 462,
+      "read_only_discount": 462,
+      "read_only_period_compare": 462,
+      "read_only_expenses": 462,
+      "read_only_profit": 462,
+      "read_only_late_receipts": 462,
+      "read_only_supplier_due": 462,
+      "read_only_cash_runway": 462,
+      "read_only_duplicates": 462
+    }
+  },
+  "mapping_status_rows": {
+    "partial": 4158,
+    "full": 1386
+  },
+  "mapping_counts_by_family": {
+    "dues": {
+      "partial": 462
+    },
+    "sales_vs_cash": {
+      "partial": 462
+    },
+    "affordability": {
+      "partial": 462
+    },
+    "allocation": {
+      "partial": 462
+    },
+    "discount": {
+      "partial": 462
+    },
+    "period_compare": {
+      "full": 462
+    },
+    "expenses": {
+      "full": 462
+    },
+    "profit": {
+      "partial": 462
+    },
+    "late_receipts": {
+      "partial": 462
+    },
+    "supplier_due": {
+      "partial": 462
+    },
+    "cash_runway": {
+      "partial": 462
+    },
+    "duplicates": {
+      "full": 462
+    }
+  },
+  "mapping_by_tool": {
+    "read_only_affordability": {
+      "status": "partial",
+      "dataset_tool": "read_only_affordability",
+      "app_tool": "read_only_affordability",
+      "reason": "Cash snapshot, commitments, reserve and purchase quote are assumptions, not ledger transaction IDs."
+    },
+    "read_only_allocation": {
+      "status": "partial",
+      "dataset_tool": "read_only_allocation",
+      "app_tool": "read_only_allocation",
+      "reason": "The ledger uses sale transaction IDs rather than invoice numbers and does not store invoice-specific receipt allocations."
+    },
+    "read_only_cash_runway": {
+      "status": "partial",
+      "dataset_tool": "read_only_cash_runway",
+      "app_tool": "read_only_cash_runway",
+      "reason": "Cash and weekly outflow must be supplied; they are not verified ledger snapshots."
+    },
+    "read_only_discount": {
+      "status": "partial",
+      "dataset_tool": "read_only_discount",
+      "app_tool": "read_only_discount",
+      "reason": "Unit costs and selling prices are supplied inputs; the ledger does not store unit-cost records."
+    },
+    "read_only_dues": {
+      "status": "partial",
+      "dataset_tool": "read_only_dues",
+      "app_tool": "read_only_dues",
+      "reason": "Explicit receipt allocations are owner supplied; empty records cannot prove a zero balance."
+    },
+    "read_only_duplicates": {
+      "status": "full",
+      "dataset_tool": "read_only_duplicates",
+      "app_tool": "read_only_duplicates",
+      "reason": "Read-only review flag compares account-scoped sale date, party and amount."
+    },
+    "read_only_expenses": {
+      "status": "full",
+      "dataset_tool": "read_only_expenses",
+      "app_tool": "read_only_expenses",
+      "reason": "Account-scoped recorded expenses, difference and percentage; zero baseline yields unknown percentage."
+    },
+    "read_only_late_receipts": {
+      "status": "partial",
+      "dataset_tool": "read_only_late_receipts",
+      "app_tool": "read_only_late_receipts",
+      "reason": "Cash and expected receipts are user-supplied scenario inputs, not verified ledger snapshots."
+    },
+    "read_only_period_compare": {
+      "status": "full",
+      "dataset_tool": "read_only_period_compare",
+      "app_tool": "read_only_period_compare",
+      "reason": "Account-scoped recorded sales, difference and percentage; zero baseline yields unknown percentage."
+    },
+    "read_only_profit": {
+      "status": "partial",
+      "dataset_tool": "read_only_profit",
+      "app_tool": "read_only_profit",
+      "reason": "COGS and stock completeness are owner supplied; the ledger has no verified inventory/COGS records."
+    },
+    "read_only_sales_vs_cash": {
+      "status": "partial",
+      "dataset_tool": "read_only_sales_vs_cash",
+      "app_tool": "read_only_sales_vs_cash",
+      "reason": "Prior-balance classification is supplied by the owner; the ledger does not link payments to invoices."
+    },
+    "read_only_supplier_due": {
+      "status": "partial",
+      "dataset_tool": "read_only_supplier_due",
+      "app_tool": "read_only_supplier_due",
+      "reason": "Due dates are owner supplied; the ledger lacks due dates and supplier-payment invoice allocations."
+    }
+  },
+  "legacy_advisor_tool_comparison_stages": {
+    "numeric_match_partial_semantics": 3003,
+    "semantic_mismatch_invoice_allocation_or_completeness": 231,
+    "missing_input_match": 351,
+    "unsupported": 2544
+  },
+  "legacy_advisor_tool_comparison_examples": {
+    "semantic_mismatch_invoice_allocation_or_completeness": [
+      "R00002-en:initial",
+      "R00002-hi:initial",
+      "R00002-kn:initial",
+      "R00050-en:initial",
+      "R00050-hi:initial",
+      "R00050-kn:initial",
+      "R00054-en:initial",
+      "R00054-hi:initial"
+    ]
+  },
+  "actual_advisor_tool_comparison_stages": {
+    "metric_match": 5199,
+    "clarification_match": 816,
+    "unknown_vs_recorded_zero": 114
+  },
+  "actual_advisor_tool_comparison_examples": {
+    "unknown_vs_recorded_zero": [
+      "R00003-en:initial",
+      "R00003-hi:initial",
+      "R00003-kn:initial",
+      "R00051-en:initial",
+      "R00051-hi:initial",
+      "R00051-kn:initial",
+      "R00055-en:initial",
+      "R00055-hi:initial"
+    ]
+  },
+  "exact_question_distinct": 5433,
+  "exact_question_repeated_rows": 111,
+  "normalized_question_distinct": 285,
+  "normalized_question_repeated_rows": 5259,
+  "exact_questions_crossing_splits": 0,
+  "normalized_questions_crossing_splits": 0,
+  "near_duplicate_method": "Casefold, replace digit sequences with <number>, remove punctuation; no semantic paraphrase detection.",
+  "errors": {},
+  "example_ids": {},
+  "arithmetic_scope": "Independent Decimal metric recomputation; does not prove natural-language meaning or translation quality."
+}

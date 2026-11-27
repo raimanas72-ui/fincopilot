@@ -1,0 +1,16 @@
+2026-11-26 11:01:43.718 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+[1795690905.234905] [061f90028c6c:1893 :f]        vfs_fuse.c:413  UCX  ERROR failed to create VFS socket: Operation not permitted
+2026-11-26 11:01:47.871 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-26 11:01:47.873 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-26 11:01:48.663 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-26 11:01:49.300 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-26 11:01:52.408 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-26 11:01:52.408 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-26 11:01:53.146 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-26 11:01:53.668 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-26 11:01:56.844 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-26 11:01:56.844 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-26 11:01:57.798 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+en signup, pages, proposal editing/language preservation, review, injected financial result, logout/login PASS
+hi signup, pages, proposal editing/language preservation, review, injected financial result, logout/login PASS
+kn signup, pages, proposal editing/language preservation, review, injected financial result, logout/login PASS

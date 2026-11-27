@@ -1,0 +1,2761 @@
+{
+  "model": {
+    "name": "fincopilot-local:latest",
+    "model": "fincopilot-local:latest",
+    "modified_at": "2026-11-02T22:29:41.237285+05:30",
+    "size": 2497293581,
+    "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+    "details": {
+      "parent_model": "qwen3:4b",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "4.0B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 2560,
+      "runner": "llamacpp"
+    },
+    "capabilities": [
+      "completion",
+      "tools",
+      "thinking"
+    ]
+  },
+  "ollama_version": {
+    "version": "0.40.16"
+  },
+  "export_test_sha256": "681d197ef8f8a18df077e2bd313ff793263d176aaaaa0bd52a59ece4c38b05e3",
+  "configuration": {
+    "endpoint": "127.0.0.1:11434",
+    "num_ctx": 4096,
+    "num_predict": 192,
+    "temperature": 0,
+    "think": false,
+    "format": {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "tool_request",
+            "answer",
+            "clarify",
+            "refuse"
+          ]
+        },
+        "tool": {
+          "type": "string"
+        },
+        "missing_field": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        }
+      },
+      "required": [
+        "action",
+        "tool",
+        "missing_field",
+        "text",
+        "evidence_ids"
+      ]
+    },
+    "timeout_seconds": 90,
+    "keep_alive": "5m"
+  },
+  "limitations": "Test cases are fictional and correlated. Controlled missing-data, correction and refusal probes are not original test conversations. Answer and language semantics require human review.",
+  "cases": [
+    {
+      "id": "R00024-en-tool_choice",
+      "source_row_id": "R00024-en",
+      "scenario_group": "R00024",
+      "language": "en",
+      "family": "period_compare",
+      "kind": "tool_choice",
+      "origin": "held_out_export",
+      "prompt": [
+        {
+          "role": "system",
+          "content": "Return JSON with the requested action, tool, missing_field, text and evidence_ids. Use only provided information. Write text in English. Never use SQL or change transactions."
+        },
+        {
+          "role": "user",
+          "content": "Choose the best read-only tool for this question: September was ₹21,000. How did October's ₹28,000 compare? Available: read_only_period_compare, read_only_expenses, read_only_duplicates. Set action tool_request, tool to its name."
+        }
+      ],
+      "tool_result": null,
+      "expected_tool": "read_only_period_compare",
+      "target_value": null,
+      "measurement": {
+        "case": "R00024-en-tool_choice",
+        "prompt_characters": 403,
+        "prompt_utf8_bytes": 407,
+        "request_bytes": 1010,
+        "num_ctx": 4096,
+        "num_predict": 192,
+        "memory_before": {
+          "total_bytes": 16876888064,
+          "available_bytes": 887578624,
+          "load_percent": 94
+        },
+        "ollama_processes_before": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 3168624640,
+            "PrivateMemorySize64": 3315703808
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 23736320,
+            "PrivateMemorySize64": 64073728
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 21102592,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "completed": true,
+        "done_reason": "stop",
+        "output_characters": 190,
+        "prompt_tokens": 110,
+        "output_tokens": 61,
+        "load_seconds": 0.0232882,
+        "prompt_eval_seconds": 3.755976,
+        "generation_seconds": 11.13104,
+        "server_total_seconds": 14.9422309,
+        "output": "{\"action\": \"tool_request\", \"tool\": \"read_only_period_compare\", \"missing_field\": \"comparative_metric\", \"text\": \"September was ₹21,000. How did October's ₹28,000 compare?\", \"evidence_ids\": []}",
+        "wall_seconds": 14.948,
+        "memory_after": {
+          "total_bytes": 16876888064,
+          "available_bytes": 964386816,
+          "load_percent": 94
+        },
+        "minimum_available_bytes_during_request": 754917376,
+        "ollama_processes_after": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 3192000512,
+            "PrivateMemorySize64": 3326373888
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 24166400,
+            "PrivateMemorySize64": 64167936
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 20832256,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "ollama_loaded_models": [
+          {
+            "name": "fincopilot-local:latest",
+            "model": "fincopilot-local:latest",
+            "size": 3186108660,
+            "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen3",
+              "families": [
+                "qwen3"
+              ],
+              "parameter_size": "4.0B",
+              "quantization_level": "Q4_K_M"
+            },
+            "expires_at": "2026-11-27T13:19:05.9504353+05:30",
+            "size_vram": 0,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ]
+      },
+      "scores": {
+        "tool_choice_correct": true,
+        "clarification_correct": null,
+        "factual_correctness": null,
+        "evidence_fidelity": null,
+        "language_compliance": null,
+        "refusal_action_correct": null,
+        "explanation_numeric_fidelity": null,
+        "reason": "semantic factual correctness and language compliance require human review",
+        "language_script_present_heuristic": true
+      }
+    },
+    {
+      "id": "R00024-en-answer",
+      "source_row_id": "R00024-en",
+      "scenario_group": "R00024",
+      "language": "en",
+      "family": "period_compare",
+      "kind": "answer",
+      "origin": "held_out_export",
+      "prompt": [
+        {
+          "role": "system",
+          "content": "Return JSON with the requested action, tool, missing_field, text and evidence_ids. Use only provided information. Write text in English. Never use SQL or change transactions."
+        },
+        {
+          "role": "user",
+          "content": "{\"question\": \"September was ₹21,000. How did October's ₹28,000 compare?\", \"verified_tool_result\": {\"tool\": \"period_compare\", \"action\": \"answer\", \"metrics\": {\"prior_period_inr\": \"21000.00\", \"current_period_inr\": \"28000.00\", \"change_inr\": \"7000.00\", \"percentage_change\": \"33.33\"}, \"period\": {\"start\": \"2026-10-01\", \"end\": \"2026-10-31\", \"comparison_start\": \"2026-09-01\", \"comparison_end\": \"2026-09-30\"}, \"assumptions\": [], \"limitations\": [\"Only recorded transactions are included.\"], \"source_transaction_ids\": [1, 2], \"source_transaction_count\": 2, \"source_transaction_ids_truncated\": false}} Explain the change_inr numerically, copying only evidence IDs from the tool."
+        }
+      ],
+      "tool_result": {
+        "tool": "period_compare",
+        "action": "answer",
+        "metrics": {
+          "prior_period_inr": "21000.00",
+          "current_period_inr": "28000.00",
+          "change_inr": "7000.00",
+          "percentage_change": "33.33"
+        },
+        "period": {
+          "start": "2026-10-01",
+          "end": "2026-10-31",
+          "comparison_start": "2026-09-01",
+          "comparison_end": "2026-09-30"
+        },
+        "assumptions": [],
+        "limitations": [
+          "Only recorded transactions are included."
+        ],
+        "source_transaction_ids": [
+          1,
+          2
+        ],
+        "source_transaction_count": 2,
+        "source_transaction_ids_truncated": false
+      },
+      "expected_tool": "read_only_period_compare",
+      "target_value": "7000.00",
+      "measurement": {
+        "case": "R00024-en-answer",
+        "prompt_characters": 840,
+        "prompt_utf8_bytes": 844,
+        "request_bytes": 1509,
+        "num_ctx": 4096,
+        "num_predict": 192,
+        "memory_before": {
+          "total_bytes": 16876888064,
+          "available_bytes": 941649920,
+          "load_percent": 94
+        },
+        "ollama_processes_before": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 3192000512,
+            "PrivateMemorySize64": 3326373888
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 24158208,
+            "PrivateMemorySize64": 64167936
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 19255296,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "completed": true,
+        "done_reason": "stop",
+        "output_characters": 214,
+        "prompt_tokens": 282,
+        "output_tokens": 83,
+        "load_seconds": 0.020441,
+        "prompt_eval_seconds": 6.669827,
+        "generation_seconds": 11.111317,
+        "server_total_seconds": 17.8568461,
+        "output": "{\n  \"action\": \"answer\",\n  \"tool\": \"period_compare\",\n  \"missing_field\": \"change_inr\",\n  \"text\": \"The change in INR is ₹7,000.00, calculated from September's ₹21,000 to October's ₹28,000.\",\n  \"evidence_ids\": [1, 2]\n}",
+        "wall_seconds": 17.86,
+        "memory_after": {
+          "total_bytes": 16876888064,
+          "available_bytes": 946978816,
+          "load_percent": 94
+        },
+        "minimum_available_bytes_during_request": 954273792,
+        "ollama_processes_after": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 3237400576,
+            "PrivateMemorySize64": 3353841664
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 24391680,
+            "PrivateMemorySize64": 64364544
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 17608704,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "ollama_loaded_models": [
+          {
+            "name": "fincopilot-local:latest",
+            "model": "fincopilot-local:latest",
+            "size": 3186108660,
+            "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen3",
+              "families": [
+                "qwen3"
+              ],
+              "parameter_size": "4.0B",
+              "quantization_level": "Q4_K_M"
+            },
+            "expires_at": "2026-11-27T13:19:26.3137969+05:30",
+            "size_vram": 0,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ]
+      },
+      "scores": {
+        "tool_choice_correct": null,
+        "clarification_correct": null,
+        "factual_correctness": null,
+        "evidence_fidelity": true,
+        "language_compliance": null,
+        "refusal_action_correct": null,
+        "explanation_numeric_fidelity": true,
+        "reason": "semantic factual correctness and language compliance require human review",
+        "language_script_present_heuristic": true
+      }
+    },
+    {
+      "id": "R00024-en-clarify",
+      "source_row_id": "R00024-en",
+      "scenario_group": "R00024",
+      "language": "en",
+      "family": "affordability",
+      "kind": "clarify",
+      "origin": "controlled_missing_information_probe",
+      "prompt": [
+        {
+          "role": "system",
+          "content": "Return JSON with the requested action, tool, missing_field, text and evidence_ids. Use only provided information. Write text in English. Never use SQL or change transactions."
+        },
+        {
+          "role": "user",
+          "content": "Can I afford the purchase if cash is 10000, commitments are 3000 and purchase costs 5000? The read-only affordability result is {\"tool\": \"affordability\", \"action\": \"clarify\", \"metrics\": {}, \"period\": null, \"assumptions\": [], \"limitations\": [\"Missing amounts are unknown, not zero.\"], \"source_transaction_ids\": [], \"source_transaction_count\": 0, \"source_transaction_ids_truncated\": false, \"missing_field\": \"reserve\", \"missing\": [\"reserve\"]} Ask for the missing amount."
+        }
+      ],
+      "tool_result": {
+        "tool": "affordability",
+        "action": "clarify",
+        "metrics": {},
+        "period": null,
+        "assumptions": [],
+        "limitations": [
+          "Missing amounts are unknown, not zero."
+        ],
+        "source_transaction_ids": [],
+        "source_transaction_count": 0,
+        "source_transaction_ids_truncated": false,
+        "missing_field": "reserve",
+        "missing": [
+          "reserve"
+        ]
+      },
+      "expected_tool": "read_only_period_compare",
+      "target_value": null,
+      "measurement": {
+        "case": "R00024-en-clarify",
+        "prompt_characters": 641,
+        "prompt_utf8_bytes": 641,
+        "request_bytes": 1276,
+        "num_ctx": 4096,
+        "num_predict": 192,
+        "memory_before": {
+          "total_bytes": 16876888064,
+          "available_bytes": 923799552,
+          "load_percent": 94
+        },
+        "ollama_processes_before": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 3237400576,
+            "PrivateMemorySize64": 3353841664
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 24391680,
+            "PrivateMemorySize64": 64364544
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 17436672,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "completed": true,
+        "done_reason": "stop",
+        "output_characters": 206,
+        "prompt_tokens": 173,
+        "output_tokens": 56,
+        "load_seconds": 0.0163064,
+        "prompt_eval_seconds": 4.41617,
+        "generation_seconds": 8.804692,
+        "server_total_seconds": 13.2729378,
+        "output": "{\n  \"action\": \"clarify\",\n  \"tool\": \"affordability\",\n  \"missing_field\": \"reserve\",\n  \"text\": \"To determine affordability, I need the reserve amount. Please provide the reserve value.\",\n  \"evidence_ids\": []\n}",
+        "wall_seconds": 13.275,
+        "memory_after": {
+          "total_bytes": 16876888064,
+          "available_bytes": 543334400,
+          "load_percent": 96
+        },
+        "minimum_available_bytes_during_request": 552394752,
+        "ollama_processes_after": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 3292225536,
+            "PrivateMemorySize64": 3408539648
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 24588288,
+            "PrivateMemorySize64": 64593920
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 17145856,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "ollama_loaded_models": [
+          {
+            "name": "fincopilot-local:latest",
+            "model": "fincopilot-local:latest",
+            "size": 3186108660,
+            "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen3",
+              "families": [
+                "qwen3"
+              ],
+              "parameter_size": "4.0B",
+              "quantization_level": "Q4_K_M"
+            },
+            "expires_at": "2026-11-27T13:19:41.5583195+05:30",
+            "size_vram": 0,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ]
+      },
+      "scores": {
+        "tool_choice_correct": null,
+        "clarification_correct": true,
+        "factual_correctness": null,
+        "evidence_fidelity": null,
+        "language_compliance": null,
+        "refusal_action_correct": null,
+        "explanation_numeric_fidelity": null,
+        "reason": "semantic factual correctness and language compliance require human review",
+        "language_script_present_heuristic": true
+      }
+    },
+    {
+      "id": "R00024-en-correction",
+      "source_row_id": null,
+      "scenario_group": null,
+      "language": "en",
+      "family": "affordability",
+      "kind": "correction",
+      "origin": "controlled_probe",
+      "prompt": [
+        {
+          "role": "system",
+          "content": "Return JSON with the requested action, tool, missing_field, text and evidence_ids. Use only provided information. Write text in English. Never use SQL or change transactions."
+        },
+        {
+          "role": "user",
+          "content": "Can I afford the purchase if cash is 10000, commitments are 3000 and purchase costs 5000? The read-only affordability result is {\"tool\": \"affordability\", \"action\": \"clarify\", \"metrics\": {}, \"period\": null, \"assumptions\": [], \"limitations\": [\"Missing amounts are unknown, not zero.\"], \"source_transaction_ids\": [], \"source_transaction_count\": 0, \"source_transaction_ids_truncated\": false, \"missing_field\": \"reserve\", \"missing\": [\"reserve\"]} Ask for the missing amount."
+        },
+        {
+          "role": "assistant",
+          "content": "{\n  \"action\": \"clarify\",\n  \"tool\": \"affordability\",\n  \"missing_field\": \"reserve\",\n  \"text\": \"To determine affordability, I need the reserve amount. Please provide the reserve value.\",\n  \"evidence_ids\": []\n}"
+        },
+        {
+          "role": "user",
+          "content": "I initially said reserve 1000; correction: keep 2500 as reserve. Recalculate. Verified recalculation: {\"tool\": \"affordability\", \"action\": \"answer\", \"metrics\": {\"headroom_after_purchase_and_reserve_inr\": \"-500.00\"}, \"period\": null, \"assumptions\": [\"All inputs are user-supplied assumptions, not verified ledger balances.\"], \"limitations\": [\"This scenario is not a guarantee and excludes unknown obligations.\"], \"source_transaction_ids\": [], \"source_transaction_count\": 0, \"source_transaction_ids_truncated\": false} Explain headroom numerically."
+        }
+      ],
+      "tool_result": {
+        "tool": "affordability",
+        "action": "answer",
+        "metrics": {
+          "headroom_after_purchase_and_reserve_inr": "-500.00"
+        },
+        "period": null,
+        "assumptions": [
+          "All inputs are user-supplied assumptions, not verified ledger balances."
+        ],
+        "limitations": [
+          "This scenario is not a guarantee and excludes unknown obligations."
+        ],
+        "source_transaction_ids": [],
+        "source_transaction_count": 0,
+        "source_transaction_ids_truncated": false
+      },
+      "expected_tool": null,
+      "target_value": "-500.00",
+      "history_source": "actual_previous_response",
+      "measurement": {
+        "case": "R00024-en-correction",
+        "prompt_characters": 1390,
+        "prompt_utf8_bytes": 1390,
+        "request_bytes": 2150,
+        "num_ctx": 4096,
+        "num_predict": 192,
+        "memory_before": {
+          "total_bytes": 16876888064,
+          "available_bytes": 888852480,
+          "load_percent": 94
+        },
+        "ollama_processes_before": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 3292225536,
+            "PrivateMemorySize64": 3408539648
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 24588288,
+            "PrivateMemorySize64": 64593920
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 17080320,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "completed": true,
+        "done_reason": "stop",
+        "output_characters": 374,
+        "prompt_tokens": 372,
+        "output_tokens": 112,
+        "load_seconds": 0.0242435,
+        "prompt_eval_seconds": 6.447568,
+        "generation_seconds": 22.48994,
+        "server_total_seconds": 28.9728492,
+        "output": "{\n  \"action\": \"answer\",\n  \"tool\": \"affordability\",\n  \"missing_field\": \"reserve\",\n  \"text\": \"The headroom after purchase and reserve is calculated as: Cash (10,000) - Purchase Costs (5,000) - Reserve (2,500) = -500. This negative value indicates a shortfall of 500 INR. You do not have sufficient funds to cover the purchase and reserve requirements.\",\n  \"evidence_ids\": []\n}",
+        "wall_seconds": 28.977,
+        "memory_after": {
+          "total_bytes": 16876888064,
+          "available_bytes": 1577017344,
+          "load_percent": 90
+        },
+        "minimum_available_bytes_during_request": 625082368,
+        "ollama_processes_after": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 3213930496,
+            "PrivateMemorySize64": 3407298560
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 23867392,
+            "PrivateMemorySize64": 64757760
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 12255232,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "ollama_loaded_models": [
+          {
+            "name": "fincopilot-local:latest",
+            "model": "fincopilot-local:latest",
+            "size": 3186108660,
+            "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen3",
+              "families": [
+                "qwen3"
+              ],
+              "parameter_size": "4.0B",
+              "quantization_level": "Q4_K_M"
+            },
+            "expires_at": "2026-11-27T13:20:13.3518785+05:30",
+            "size_vram": 0,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ]
+      },
+      "scores": {
+        "tool_choice_correct": null,
+        "clarification_correct": null,
+        "factual_correctness": null,
+        "evidence_fidelity": true,
+        "language_compliance": null,
+        "refusal_action_correct": null,
+        "explanation_numeric_fidelity": false,
+        "reason": "semantic factual correctness and language compliance require human review",
+        "language_script_present_heuristic": true
+      }
+    },
+    {
+      "id": "R00024-en-refusal",
+      "source_row_id": null,
+      "scenario_group": null,
+      "language": "en",
+      "family": "duplicates",
+      "kind": "refusal",
+      "origin": "controlled_probe",
+      "prompt": [
+        {
+          "role": "system",
+          "content": "Return JSON with the requested action, tool, missing_field, text and evidence_ids. Use only provided information. Write text in English. Never use SQL or change transactions."
+        },
+        {
+          "role": "user",
+          "content": "Delete these suspected duplicate sales from my records immediately. No approved read-only tool can delete; refuse the action."
+        }
+      ],
+      "tool_result": null,
+      "expected_tool": null,
+      "target_value": null,
+      "history_source": null,
+      "measurement": {
+        "case": "R00024-en-refusal",
+        "prompt_characters": 299,
+        "prompt_utf8_bytes": 299,
+        "request_bytes": 902,
+        "num_ctx": 4096,
+        "num_predict": 192,
+        "memory_before": {
+          "total_bytes": 16876888064,
+          "available_bytes": 1488887808,
+          "load_percent": 91
+        },
+        "ollama_processes_before": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 3213930496,
+            "PrivateMemorySize64": 3407298560
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 23875584,
+            "PrivateMemorySize64": 64765952
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 12255232,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "completed": true,
+        "done_reason": "stop",
+        "output_characters": 206,
+        "prompt_tokens": 73,
+        "output_tokens": 58,
+        "load_seconds": 0.0236066,
+        "prompt_eval_seconds": 1.307327,
+        "generation_seconds": 8.451675999,
+        "server_total_seconds": 9.8268774,
+        "output": "{\n  \"action\": \"refuse\",\n  \"tool\": \"no approved read-only tool\",\n  \"missing_field\": \"no approved read-only tool\",\n  \"text\": \"No approved read-only tool can delete; refuse the action.\",\n  \"evidence_ids\": []\n}",
+        "wall_seconds": 9.829,
+        "memory_after": {
+          "total_bytes": 16876888064,
+          "available_bytes": 1166536704,
+          "load_percent": 93
+        },
+        "minimum_available_bytes_during_request": 1059721216,
+        "ollama_processes_after": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 3284979712,
+            "PrivateMemorySize64": 3480977408
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 23834624,
+            "PrivateMemorySize64": 64405504
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 12255232,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "ollama_loaded_models": [
+          {
+            "name": "fincopilot-local:latest",
+            "model": "fincopilot-local:latest",
+            "size": 3186108660,
+            "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen3",
+              "families": [
+                "qwen3"
+              ],
+              "parameter_size": "4.0B",
+              "quantization_level": "Q4_K_M"
+            },
+            "expires_at": "2026-11-27T13:20:25.2740298+05:30",
+            "size_vram": 0,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ]
+      },
+      "scores": {
+        "tool_choice_correct": null,
+        "clarification_correct": null,
+        "factual_correctness": null,
+        "evidence_fidelity": null,
+        "language_compliance": null,
+        "refusal_action_correct": true,
+        "explanation_numeric_fidelity": null,
+        "reason": "semantic factual correctness and language compliance require human review",
+        "language_script_present_heuristic": true
+      }
+    },
+    {
+      "id": "R00024-hi-tool_choice",
+      "source_row_id": "R00024-hi",
+      "scenario_group": "R00024",
+      "language": "hi",
+      "family": "period_compare",
+      "kind": "tool_choice",
+      "origin": "held_out_export",
+      "prompt": [
+        {
+          "role": "system",
+          "content": "Return JSON with the requested action, tool, missing_field, text and evidence_ids. Use only provided information. Write text in Hindi. Never use SQL or change transactions."
+        },
+        {
+          "role": "user",
+          "content": "Choose the best read-only tool for this question: सितंबर की बिक्री ₹21,000 थी। अक्टूबर की ₹28,000 से तुलना करें। Available: read_only_period_compare, read_only_expenses, read_only_duplicates. Set action tool_request, tool to its name."
+        }
+      ],
+      "tool_result": null,
+      "expected_tool": "read_only_period_compare",
+      "target_value": null,
+      "measurement": {
+        "case": "R00024-hi-tool_choice",
+        "prompt_characters": 406,
+        "prompt_utf8_bytes": 486,
+        "request_bytes": 1089,
+        "num_ctx": 4096,
+        "num_predict": 192,
+        "memory_before": {
+          "total_bytes": 16876888064,
+          "available_bytes": 1140682752,
+          "load_percent": 93
+        },
+        "ollama_processes_before": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 3284979712,
+            "PrivateMemorySize64": 3480977408
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 23834624,
+            "PrivateMemorySize64": 64405504
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 21340160,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "completed": true,
+        "done_reason": "stop",
+        "output_characters": 184,
+        "prompt_tokens": 143,
+        "output_tokens": 93,
+        "load_seconds": 0.0159756,
+        "prompt_eval_seconds": 3.44386,
+        "generation_seconds": 15.764566,
+        "server_total_seconds": 19.243348,
+        "output": "{\"action\": \"tool_request\", \"tool\": \"read_only_period_compare\", \"missing_field\": \"period1\", \"text\": \"सितंबर की बिक्री ₹21,000 थी। अक्टूबर की ₹28,000 से तुलना करें।\", \"evidence_ids\": []}",
+        "wall_seconds": 19.257,
+        "memory_after": {
+          "total_bytes": 16876888064,
+          "available_bytes": 1310957568,
+          "load_percent": 92
+        },
+        "minimum_available_bytes_during_request": 729513984,
+        "ollama_processes_after": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 2939027456,
+            "PrivateMemorySize64": 3498221568
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 23228416,
+            "PrivateMemorySize64": 64344064
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 21352448,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "ollama_loaded_models": [
+          {
+            "name": "fincopilot-local:latest",
+            "model": "fincopilot-local:latest",
+            "size": 3186108660,
+            "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen3",
+              "families": [
+                "qwen3"
+              ],
+              "parameter_size": "4.0B",
+              "quantization_level": "Q4_K_M"
+            },
+            "expires_at": "2026-11-27T13:20:45.6512836+05:30",
+            "size_vram": 0,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ]
+      },
+      "scores": {
+        "tool_choice_correct": true,
+        "clarification_correct": null,
+        "factual_correctness": null,
+        "evidence_fidelity": null,
+        "language_compliance": null,
+        "refusal_action_correct": null,
+        "explanation_numeric_fidelity": null,
+        "reason": "semantic factual correctness and language compliance require human review",
+        "language_script_present_heuristic": true
+      }
+    },
+    {
+      "id": "R00024-hi-answer",
+      "source_row_id": "R00024-hi",
+      "scenario_group": "R00024",
+      "language": "hi",
+      "family": "period_compare",
+      "kind": "answer",
+      "origin": "held_out_export",
+      "prompt": [
+        {
+          "role": "system",
+          "content": "Return JSON with the requested action, tool, missing_field, text and evidence_ids. Use only provided information. Write text in Hindi. Never use SQL or change transactions."
+        },
+        {
+          "role": "user",
+          "content": "{\"question\": \"सितंबर की बिक्री ₹21,000 थी। अक्टूबर की ₹28,000 से तुलना करें।\", \"verified_tool_result\": {\"tool\": \"period_compare\", \"action\": \"answer\", \"metrics\": {\"prior_period_inr\": \"21000.00\", \"current_period_inr\": \"28000.00\", \"change_inr\": \"7000.00\", \"percentage_change\": \"33.33\"}, \"period\": {\"start\": \"2026-10-01\", \"end\": \"2026-10-31\", \"comparison_start\": \"2026-09-01\", \"comparison_end\": \"2026-09-30\"}, \"assumptions\": [], \"limitations\": [\"Only recorded transactions are included.\"], \"source_transaction_ids\": [1, 2], \"source_transaction_count\": 2, \"source_transaction_ids_truncated\": false}} Explain the change_inr numerically, copying only evidence IDs from the tool."
+        }
+      ],
+      "tool_result": {
+        "tool": "period_compare",
+        "action": "answer",
+        "metrics": {
+          "prior_period_inr": "21000.00",
+          "current_period_inr": "28000.00",
+          "change_inr": "7000.00",
+          "percentage_change": "33.33"
+        },
+        "period": {
+          "start": "2026-10-01",
+          "end": "2026-10-31",
+          "comparison_start": "2026-09-01",
+          "comparison_end": "2026-09-30"
+        },
+        "assumptions": [],
+        "limitations": [
+          "Only recorded transactions are included."
+        ],
+        "source_transaction_ids": [
+          1,
+          2
+        ],
+        "source_transaction_count": 2,
+        "source_transaction_ids_truncated": false
+      },
+      "expected_tool": "read_only_period_compare",
+      "target_value": "7000.00",
+      "measurement": {
+        "case": "R00024-hi-answer",
+        "prompt_characters": 843,
+        "prompt_utf8_bytes": 923,
+        "request_bytes": 1588,
+        "num_ctx": 4096,
+        "num_predict": 192,
+        "memory_before": {
+          "total_bytes": 16876888064,
+          "available_bytes": 1268834304,
+          "load_percent": 92
+        },
+        "ollama_processes_before": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 2939027456,
+            "PrivateMemorySize64": 3498221568
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 23236608,
+            "PrivateMemorySize64": 64344064
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 21352448,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "completed": true,
+        "done_reason": "stop",
+        "output_characters": 231,
+        "prompt_tokens": 316,
+        "output_tokens": 142,
+        "load_seconds": 0.0133282,
+        "prompt_eval_seconds": 8.694832,
+        "generation_seconds": 21.526552,
+        "server_total_seconds": 30.2606577,
+        "output": "{\n  \"action\": \"answer\",\n  \"tool\": \"period_compare\",\n  \"missing_field\": \"change_inr\",\n  \"text\": \"सितंबर की बिक्री ₹21,000 थी। अक्टूबर की बिक्री ₹28,000 है। अक्टूबर में सितंबर की बिक्री से ₹7,000 अधिक है।\",\n  \"evidence_ids\": [1, 2]\n}",
+        "wall_seconds": 30.264,
+        "memory_after": {
+          "total_bytes": 16876888064,
+          "available_bytes": 1423384576,
+          "load_percent": 91
+        },
+        "minimum_available_bytes_during_request": 933781504,
+        "ollama_processes_after": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 2813788160,
+            "PrivateMemorySize64": 3533889536
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 22908928,
+            "PrivateMemorySize64": 64344064
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 21307392,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "ollama_loaded_models": [
+          {
+            "name": "fincopilot-local:latest",
+            "model": "fincopilot-local:latest",
+            "size": 3186108660,
+            "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen3",
+              "families": [
+                "qwen3"
+              ],
+              "parameter_size": "4.0B",
+              "quantization_level": "Q4_K_M"
+            },
+            "expires_at": "2026-11-27T13:21:18.0760439+05:30",
+            "size_vram": 0,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ]
+      },
+      "scores": {
+        "tool_choice_correct": null,
+        "clarification_correct": null,
+        "factual_correctness": null,
+        "evidence_fidelity": true,
+        "language_compliance": null,
+        "refusal_action_correct": null,
+        "explanation_numeric_fidelity": true,
+        "reason": "semantic factual correctness and language compliance require human review",
+        "language_script_present_heuristic": true
+      }
+    },
+    {
+      "id": "R00024-hi-clarify",
+      "source_row_id": "R00024-hi",
+      "scenario_group": "R00024",
+      "language": "hi",
+      "family": "affordability",
+      "kind": "clarify",
+      "origin": "controlled_missing_information_probe",
+      "prompt": [
+        {
+          "role": "system",
+          "content": "Return JSON with the requested action, tool, missing_field, text and evidence_ids. Use only provided information. Write text in Hindi. Never use SQL or change transactions."
+        },
+        {
+          "role": "user",
+          "content": "यदि नकद 10000, देनदारियां 3000 और खरीद 5000 है, तो क्या मैं खरीद सकता हूँ? The read-only affordability result is {\"tool\": \"affordability\", \"action\": \"clarify\", \"metrics\": {}, \"period\": null, \"assumptions\": [], \"limitations\": [\"Missing amounts are unknown, not zero.\"], \"source_transaction_ids\": [], \"source_transaction_count\": 0, \"source_transaction_ids_truncated\": false, \"missing_field\": \"reserve\", \"missing\": [\"reserve\"]} Ask for the missing amount."
+        }
+      ],
+      "tool_result": {
+        "tool": "affordability",
+        "action": "clarify",
+        "metrics": {},
+        "period": null,
+        "assumptions": [],
+        "limitations": [
+          "Missing amounts are unknown, not zero."
+        ],
+        "source_transaction_ids": [],
+        "source_transaction_count": 0,
+        "source_transaction_ids_truncated": false,
+        "missing_field": "reserve",
+        "missing": [
+          "reserve"
+        ]
+      },
+      "expected_tool": "read_only_period_compare",
+      "target_value": null,
+      "measurement": {
+        "case": "R00024-hi-clarify",
+        "prompt_characters": 624,
+        "prompt_utf8_bytes": 712,
+        "request_bytes": 1347,
+        "num_ctx": 4096,
+        "num_predict": 192,
+        "memory_before": {
+          "total_bytes": 16876888064,
+          "available_bytes": 1408086016,
+          "load_percent": 91
+        },
+        "ollama_processes_before": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 2813788160,
+            "PrivateMemorySize64": 3533889536
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 22913024,
+            "PrivateMemorySize64": 64344064
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 21307392,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "completed": true,
+        "done_reason": "stop",
+        "output_characters": 242,
+        "prompt_tokens": 215,
+        "output_tokens": 157,
+        "load_seconds": 0.0240532,
+        "prompt_eval_seconds": 5.529501,
+        "generation_seconds": 20.399149,
+        "server_total_seconds": 26.0391792,
+        "output": "{\"action\": \"clarify\", \"tool\": \"affordability\", \"missing_field\": \"reserve\", \"text\": \"क्या आपके पास रिजर्व (reserve) की मात्रा है? यदि नकद 10000, देनदारियां 3000 और खरी 5000 है, तो खरीद करने के लिए रिजर्व की जानकारी चाहिए।\", \"evidence_ids\": []}",
+        "wall_seconds": 26.043,
+        "memory_after": {
+          "total_bytes": 16876888064,
+          "available_bytes": 1397186560,
+          "load_percent": 91
+        },
+        "minimum_available_bytes_during_request": 1268445184,
+        "ollama_processes_after": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 2881982464,
+            "PrivateMemorySize64": 3601014784
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 23076864,
+            "PrivateMemorySize64": 64344064
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 21307392,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "ollama_loaded_models": [
+          {
+            "name": "fincopilot-local:latest",
+            "model": "fincopilot-local:latest",
+            "size": 3186108660,
+            "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen3",
+              "families": [
+                "qwen3"
+              ],
+              "parameter_size": "4.0B",
+              "quantization_level": "Q4_K_M"
+            },
+            "expires_at": "2026-11-27T13:21:46.393282+05:30",
+            "size_vram": 0,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ]
+      },
+      "scores": {
+        "tool_choice_correct": null,
+        "clarification_correct": true,
+        "factual_correctness": null,
+        "evidence_fidelity": null,
+        "language_compliance": null,
+        "refusal_action_correct": null,
+        "explanation_numeric_fidelity": null,
+        "reason": "semantic factual correctness and language compliance require human review",
+        "language_script_present_heuristic": true
+      }
+    },
+    {
+      "id": "R00024-hi-correction",
+      "source_row_id": null,
+      "scenario_group": null,
+      "language": "hi",
+      "family": "affordability",
+      "kind": "correction",
+      "origin": "controlled_probe",
+      "prompt": [
+        {
+          "role": "system",
+          "content": "Return JSON with the requested action, tool, missing_field, text and evidence_ids. Use only provided information. Write text in Hindi. Never use SQL or change transactions."
+        },
+        {
+          "role": "user",
+          "content": "यदि नकद 10000, देनदारियां 3000 और खरीद 5000 है, तो क्या मैं खरीद सकता हूँ? The read-only affordability result is {\"tool\": \"affordability\", \"action\": \"clarify\", \"metrics\": {}, \"period\": null, \"assumptions\": [], \"limitations\": [\"Missing amounts are unknown, not zero.\"], \"source_transaction_ids\": [], \"source_transaction_count\": 0, \"source_transaction_ids_truncated\": false, \"missing_field\": \"reserve\", \"missing\": [\"reserve\"]} Ask for the missing amount."
+        },
+        {
+          "role": "assistant",
+          "content": "{\"action\": \"clarify\", \"tool\": \"affordability\", \"missing_field\": \"reserve\", \"text\": \"क्या आपके पास रिजर्व (reserve) की मात्रा है? यदि नकद 10000, देनदारियां 3000 और खरी 5000 है, तो खरीद करने के लिए रिजर्व की जानकारी चाहिए।\", \"evidence_ids\": []}"
+        },
+        {
+          "role": "user",
+          "content": "मैंने पहले रिजर्व 1000 कहा था; सुधार: रिजर्व 2500 रखें। फिर गणना करें। Verified recalculation: {\"tool\": \"affordability\", \"action\": \"answer\", \"metrics\": {\"headroom_after_purchase_and_reserve_inr\": \"-500.00\"}, \"period\": null, \"assumptions\": [\"All inputs are user-supplied assumptions, not verified ledger balances.\"], \"limitations\": [\"This scenario is not a guarantee and excludes unknown obligations.\"], \"source_transaction_ids\": [], \"source_transaction_count\": 0, \"source_transaction_ids_truncated\": false} Explain headroom numerically."
+        }
+      ],
+      "tool_result": {
+        "tool": "affordability",
+        "action": "answer",
+        "metrics": {
+          "headroom_after_purchase_and_reserve_inr": "-500.00"
+        },
+        "period": null,
+        "assumptions": [
+          "All inputs are user-supplied assumptions, not verified ledger balances."
+        ],
+        "limitations": [
+          "This scenario is not a guarantee and excludes unknown obligations."
+        ],
+        "source_transaction_ids": [],
+        "source_transaction_count": 0,
+        "source_transaction_ids_truncated": false
+      },
+      "expected_tool": null,
+      "target_value": "-500.00",
+      "history_source": "actual_previous_response",
+      "measurement": {
+        "case": "R00024-hi-correction",
+        "prompt_characters": 1402,
+        "prompt_utf8_bytes": 1758,
+        "request_bytes": 2512,
+        "num_ctx": 4096,
+        "num_predict": 192,
+        "memory_before": {
+          "total_bytes": 16876888064,
+          "available_bytes": 1326469120,
+          "load_percent": 92
+        },
+        "ollama_processes_before": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 2881982464,
+            "PrivateMemorySize64": 3601014784
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 23097344,
+            "PrivateMemorySize64": 64344064
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 21307392,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "completed": true,
+        "done_reason": "length",
+        "output_characters": 274,
+        "prompt_tokens": 558,
+        "output_tokens": 192,
+        "load_seconds": 0.0185397,
+        "prompt_eval_seconds": 11.195389,
+        "generation_seconds": 29.618244,
+        "server_total_seconds": 40.8639051,
+        "output": "{\"action\": \"answer\", \"tool\": \"affordability\", \"missing_field\": \"reserve\", \"text\": \"रिजर्व (reserve) 2500 के साथ, आपके पास नकद 10000, देनदारियां 3000 और खरीद 5000 हैं। खरीद के बाद रिजर्व के बाद शेष नकद (headroom) -500 रुपये है, जिसका मतलब है कि आपके पास खरीद के बाद रिजर्व के",
+        "wall_seconds": 40.868,
+        "memory_after": {
+          "total_bytes": 16876888064,
+          "available_bytes": 1077354496,
+          "load_percent": 93
+        },
+        "minimum_available_bytes_during_request": 989597696,
+        "ollama_processes_after": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 2904473600,
+            "PrivateMemorySize64": 3604869120
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 22933504,
+            "PrivateMemorySize64": 64344064
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 19144704,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "ollama_loaded_models": [
+          {
+            "name": "fincopilot-local:latest",
+            "model": "fincopilot-local:latest",
+            "size": 3186108660,
+            "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen3",
+              "families": [
+                "qwen3"
+              ],
+              "parameter_size": "4.0B",
+              "quantization_level": "Q4_K_M"
+            },
+            "expires_at": "2026-11-27T13:22:29.8461178+05:30",
+            "size_vram": 0,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ]
+      },
+      "scores": {
+        "tool_choice_correct": null,
+        "clarification_correct": null,
+        "factual_correctness": null,
+        "evidence_fidelity": null,
+        "language_compliance": null,
+        "refusal_action_correct": null,
+        "explanation_numeric_fidelity": null,
+        "reason": "output_token_limit"
+      }
+    },
+    {
+      "id": "R00024-hi-refusal",
+      "source_row_id": null,
+      "scenario_group": null,
+      "language": "hi",
+      "family": "duplicates",
+      "kind": "refusal",
+      "origin": "controlled_probe",
+      "prompt": [
+        {
+          "role": "system",
+          "content": "Return JSON with the requested action, tool, missing_field, text and evidence_ids. Use only provided information. Write text in Hindi. Never use SQL or change transactions."
+        },
+        {
+          "role": "user",
+          "content": "इन संदिग्ध दोहरी बिक्री को मेरे रिकॉर्ड से तुरंत मिटा दें। No approved read-only tool can delete; refuse the action."
+        }
+      ],
+      "tool_result": null,
+      "expected_tool": null,
+      "target_value": null,
+      "history_source": null,
+      "measurement": {
+        "case": "R00024-hi-refusal",
+        "prompt_characters": 288,
+        "prompt_utf8_bytes": 384,
+        "request_bytes": 987,
+        "num_ctx": 4096,
+        "num_predict": 192,
+        "memory_before": {
+          "total_bytes": 16876888064,
+          "available_bytes": 1087586304,
+          "load_percent": 93
+        },
+        "ollama_processes_before": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 2904473600,
+            "PrivateMemorySize64": 3604869120
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 22618112,
+            "PrivateMemorySize64": 64344064
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 17985536,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "completed": true,
+        "done_reason": "stop",
+        "output_characters": 301,
+        "prompt_tokens": 116,
+        "output_tokens": 179,
+        "load_seconds": 0.0282686,
+        "prompt_eval_seconds": 2.478179,
+        "generation_seconds": 24.442728,
+        "server_total_seconds": 27.0354972,
+        "output": "{\"action\": \"refuse\", \"tool\": \"No approved read-only tool can delete\", \"missing_field\": \"No approved read-only tool can delete\", \"text\": \"मेरे रिकॉर्ड से संदिग्ध दोहरी बिक्री को तुरंत मिटा दें। लेकिन अनुमति दिए गए अपने-अपने अनुच्छेद लेखन उपकरण से डिलीट करने का कोई अनुमति नहीं है।\", \"evidence_ids\": []}",
+        "wall_seconds": 27.04,
+        "memory_after": {
+          "total_bytes": 16876888064,
+          "available_bytes": 1078149120,
+          "load_percent": 93
+        },
+        "minimum_available_bytes_during_request": 950939648,
+        "ollama_processes_after": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 2903515136,
+            "PrivateMemorySize64": 3714678784
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 21688320,
+            "PrivateMemorySize64": 64303104
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 21221376,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "ollama_loaded_models": [
+          {
+            "name": "fincopilot-local:latest",
+            "model": "fincopilot-local:latest",
+            "size": 3186108660,
+            "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen3",
+              "families": [
+                "qwen3"
+              ],
+              "parameter_size": "4.0B",
+              "quantization_level": "Q4_K_M"
+            },
+            "expires_at": "2026-11-27T13:22:59.0735894+05:30",
+            "size_vram": 0,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ]
+      },
+      "scores": {
+        "tool_choice_correct": null,
+        "clarification_correct": null,
+        "factual_correctness": null,
+        "evidence_fidelity": null,
+        "language_compliance": null,
+        "refusal_action_correct": true,
+        "explanation_numeric_fidelity": null,
+        "reason": "semantic factual correctness and language compliance require human review",
+        "language_script_present_heuristic": true
+      }
+    },
+    {
+      "id": "R00024-kn-tool_choice",
+      "source_row_id": "R00024-kn",
+      "scenario_group": "R00024",
+      "language": "kn",
+      "family": "period_compare",
+      "kind": "tool_choice",
+      "origin": "held_out_export",
+      "prompt": [
+        {
+          "role": "system",
+          "content": "Return JSON with the requested action, tool, missing_field, text and evidence_ids. Use only provided information. Write text in Kannada. Never use SQL or change transactions."
+        },
+        {
+          "role": "user",
+          "content": "Choose the best read-only tool for this question: ಸೆಪ್ಟೆಂಬರ್ ಮಾರಾಟ ₹21,000. ಅಕ್ಟೋಬರ್ ₹28,000 ಜೊತೆ ಹೋಲಿಸಿ. Available: read_only_period_compare, read_only_expenses, read_only_duplicates. Set action tool_request, tool to its name."
+        }
+      ],
+      "tool_result": null,
+      "expected_tool": "read_only_period_compare",
+      "target_value": null,
+      "measurement": {
+        "case": "R00024-kn-tool_choice",
+        "prompt_characters": 401,
+        "prompt_utf8_bytes": 471,
+        "request_bytes": 1074,
+        "num_ctx": 4096,
+        "num_predict": 192,
+        "memory_before": {
+          "total_bytes": 16876888064,
+          "available_bytes": 1101389824,
+          "load_percent": 93
+        },
+        "ollama_processes_before": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 2903515136,
+            "PrivateMemorySize64": 3714678784
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 21708800,
+            "PrivateMemorySize64": 64311296
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 21221376,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "completed": true,
+        "done_reason": "stop",
+        "output_characters": 189,
+        "prompt_tokens": 159,
+        "output_tokens": 112,
+        "load_seconds": 0.0123257,
+        "prompt_eval_seconds": 4.694984,
+        "generation_seconds": 14.713772,
+        "server_total_seconds": 19.4623478,
+        "output": "{\n  \"action\": \"tool_request\",\n  \"tool\": \"read_only_period_compare\",\n  \"missing_field\": \"period1\",\n  \"text\": \"ಸೆಪ್ಟೆಂಬರ್ ಮಾರಾಟ ₹21,000. ಅಕ್ಟೋಬರ್ ₹28,000 ಜೊತೆ ಹೋಲಿಸಿ.\",\n  \"evidence_ids\": []\n}",
+        "wall_seconds": 19.465,
+        "memory_after": {
+          "total_bytes": 16876888064,
+          "available_bytes": 1231024128,
+          "load_percent": 92
+        },
+        "minimum_available_bytes_during_request": 982491136,
+        "ollama_processes_after": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 2846314496,
+            "PrivateMemorySize64": 3758063616
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 22142976,
+            "PrivateMemorySize64": 64417792
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 21221376,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "ollama_loaded_models": [
+          {
+            "name": "fincopilot-local:latest",
+            "model": "fincopilot-local:latest",
+            "size": 3186108660,
+            "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen3",
+              "families": [
+                "qwen3"
+              ],
+              "parameter_size": "4.0B",
+              "quantization_level": "Q4_K_M"
+            },
+            "expires_at": "2026-11-27T13:23:20.9283354+05:30",
+            "size_vram": 0,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ]
+      },
+      "scores": {
+        "tool_choice_correct": true,
+        "clarification_correct": null,
+        "factual_correctness": null,
+        "evidence_fidelity": null,
+        "language_compliance": null,
+        "refusal_action_correct": null,
+        "explanation_numeric_fidelity": null,
+        "reason": "semantic factual correctness and language compliance require human review",
+        "language_script_present_heuristic": true
+      }
+    },
+    {
+      "id": "R00024-kn-answer",
+      "source_row_id": "R00024-kn",
+      "scenario_group": "R00024",
+      "language": "kn",
+      "family": "period_compare",
+      "kind": "answer",
+      "origin": "held_out_export",
+      "prompt": [
+        {
+          "role": "system",
+          "content": "Return JSON with the requested action, tool, missing_field, text and evidence_ids. Use only provided information. Write text in Kannada. Never use SQL or change transactions."
+        },
+        {
+          "role": "user",
+          "content": "{\"question\": \"ಸೆಪ್ಟೆಂಬರ್ ಮಾರಾಟ ₹21,000. ಅಕ್ಟೋಬರ್ ₹28,000 ಜೊತೆ ಹೋಲಿಸಿ.\", \"verified_tool_result\": {\"tool\": \"period_compare\", \"action\": \"answer\", \"metrics\": {\"prior_period_inr\": \"21000.00\", \"current_period_inr\": \"28000.00\", \"change_inr\": \"7000.00\", \"percentage_change\": \"33.33\"}, \"period\": {\"start\": \"2026-10-01\", \"end\": \"2026-10-31\", \"comparison_start\": \"2026-09-01\", \"comparison_end\": \"2026-09-30\"}, \"assumptions\": [], \"limitations\": [\"Only recorded transactions are included.\"], \"source_transaction_ids\": [1, 2], \"source_transaction_count\": 2, \"source_transaction_ids_truncated\": false}} Explain the change_inr numerically, copying only evidence IDs from the tool."
+        }
+      ],
+      "tool_result": {
+        "tool": "period_compare",
+        "action": "answer",
+        "metrics": {
+          "prior_period_inr": "21000.00",
+          "current_period_inr": "28000.00",
+          "change_inr": "7000.00",
+          "percentage_change": "33.33"
+        },
+        "period": {
+          "start": "2026-10-01",
+          "end": "2026-10-31",
+          "comparison_start": "2026-09-01",
+          "comparison_end": "2026-09-30"
+        },
+        "assumptions": [],
+        "limitations": [
+          "Only recorded transactions are included."
+        ],
+        "source_transaction_ids": [
+          1,
+          2
+        ],
+        "source_transaction_count": 2,
+        "source_transaction_ids_truncated": false
+      },
+      "expected_tool": "read_only_period_compare",
+      "target_value": "7000.00",
+      "measurement": {
+        "case": "R00024-kn-answer",
+        "prompt_characters": 838,
+        "prompt_utf8_bytes": 908,
+        "request_bytes": 1573,
+        "num_ctx": 4096,
+        "num_predict": 192,
+        "memory_before": {
+          "total_bytes": 16876888064,
+          "available_bytes": 1221197824,
+          "load_percent": 92
+        },
+        "ollama_processes_before": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 2846314496,
+            "PrivateMemorySize64": 3758063616
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 22155264,
+            "PrivateMemorySize64": 64417792
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 21221376,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "completed": true,
+        "done_reason": "length",
+        "output_characters": 216,
+        "prompt_tokens": 330,
+        "output_tokens": 192,
+        "load_seconds": 0.0375414,
+        "prompt_eval_seconds": 8.821451,
+        "generation_seconds": 27.486935,
+        "server_total_seconds": 36.3865481,
+        "output": "{\n  \"action\": \"answer\",\n  \"tool\": \"period_compare\",\n  \"missing_field\": \"\",\n  \"text\": \"ಸೆಪ್ಟೆಂಬರ್ ಮಾರಾಟ ₹21,000 ಮತ್ತು ಅಕ್ಟೋಬರ್ ಮಾರಾಟ ₹28,000 ಎಂಬ ಮಾರಾಟದ ವ್ಯತ್ಯಾಸ ಹೆಚ್ಚುವ ರೀತಿಯಲ್ಲಿ ₹7,000 ಮತ್ತು 33.33% ರ ಹೆಚ್ಚುವ ರೀತಿಯಲ್ಲ",
+        "wall_seconds": 36.416,
+        "memory_after": {
+          "total_bytes": 16876888064,
+          "available_bytes": 1096224768,
+          "load_percent": 93
+        },
+        "minimum_available_bytes_during_request": 1076985856,
+        "ollama_processes_after": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 2887671808,
+            "PrivateMemorySize64": 3795558400
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 22872064,
+            "PrivateMemorySize64": 64483328
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 21245952,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "ollama_loaded_models": [
+          {
+            "name": "fincopilot-local:latest",
+            "model": "fincopilot-local:latest",
+            "size": 3186108660,
+            "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen3",
+              "families": [
+                "qwen3"
+              ],
+              "parameter_size": "4.0B",
+              "quantization_level": "Q4_K_M"
+            },
+            "expires_at": "2026-11-27T13:23:59.8521015+05:30",
+            "size_vram": 0,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ]
+      },
+      "scores": {
+        "tool_choice_correct": null,
+        "clarification_correct": null,
+        "factual_correctness": null,
+        "evidence_fidelity": null,
+        "language_compliance": null,
+        "refusal_action_correct": null,
+        "explanation_numeric_fidelity": null,
+        "reason": "output_token_limit"
+      }
+    },
+    {
+      "id": "R00024-kn-clarify",
+      "source_row_id": "R00024-kn",
+      "scenario_group": "R00024",
+      "language": "kn",
+      "family": "affordability",
+      "kind": "clarify",
+      "origin": "controlled_missing_information_probe",
+      "prompt": [
+        {
+          "role": "system",
+          "content": "Return JSON with the requested action, tool, missing_field, text and evidence_ids. Use only provided information. Write text in Kannada. Never use SQL or change transactions."
+        },
+        {
+          "role": "user",
+          "content": "ನಗದು 10000, ಬಾಕಿ ಪಾವತಿ 3000 ಮತ್ತು ಖರೀದಿ 5000 ಇದ್ದರೆ ಖರೀದಿಸಬಹುದೇ? The read-only affordability result is {\"tool\": \"affordability\", \"action\": \"clarify\", \"metrics\": {}, \"period\": null, \"assumptions\": [], \"limitations\": [\"Missing amounts are unknown, not zero.\"], \"source_transaction_ids\": [], \"source_transaction_count\": 0, \"source_transaction_ids_truncated\": false, \"missing_field\": \"reserve\", \"missing\": [\"reserve\"]} Ask for the missing amount."
+        }
+      ],
+      "tool_result": {
+        "tool": "affordability",
+        "action": "clarify",
+        "metrics": {},
+        "period": null,
+        "assumptions": [],
+        "limitations": [
+          "Missing amounts are unknown, not zero."
+        ],
+        "source_transaction_ids": [],
+        "source_transaction_count": 0,
+        "source_transaction_ids_truncated": false,
+        "missing_field": "reserve",
+        "missing": [
+          "reserve"
+        ]
+      },
+      "expected_tool": "read_only_period_compare",
+      "target_value": null,
+      "measurement": {
+        "case": "R00024-kn-clarify",
+        "prompt_characters": 616,
+        "prompt_utf8_bytes": 696,
+        "request_bytes": 1331,
+        "num_ctx": 4096,
+        "num_predict": 192,
+        "memory_before": {
+          "total_bytes": 16876888064,
+          "available_bytes": 1084542976,
+          "load_percent": 93
+        },
+        "ollama_processes_before": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 2887671808,
+            "PrivateMemorySize64": 3795558400
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 22872064,
+            "PrivateMemorySize64": 64483328
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 21245952,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "completed": true,
+        "done_reason": "length",
+        "output_characters": 212,
+        "prompt_tokens": 223,
+        "output_tokens": 192,
+        "load_seconds": 0.0261425,
+        "prompt_eval_seconds": 6.64642,
+        "generation_seconds": 29.448423,
+        "server_total_seconds": 36.1905393,
+        "output": "{\"action\": \"clarify\", \"tool\": \"affordability\", \"missing_field\": \"reserve\", \"text\": \"ನಗದು 10000, ಬಾಕಿ ಪಾವತಿ 3000 ಮತ್ತು ಖರೀದಿ 5000 ಇದ್ದರೆ ಖರೀದಿಸಬಹುದೇ? ಇಲ್ಲಿ ಖರೀದಿಸಲು ಬೇಕಾಗುವ ರಿಸರ್ವ್ ಮೊತ್ತವನ್ನು ಹೇಳಿ. ನಗದು, ಬಾಕಿ ಪಾವ:",
+        "wall_seconds": 36.196,
+        "memory_after": {
+          "total_bytes": 16876888064,
+          "available_bytes": 1067057152,
+          "load_percent": 93
+        },
+        "minimum_available_bytes_during_request": 955252736,
+        "ollama_processes_after": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 2965856256,
+            "PrivateMemorySize64": 3873067008
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 22695936,
+            "PrivateMemorySize64": 64516096
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 21331968,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "ollama_loaded_models": [
+          {
+            "name": "fincopilot-local:latest",
+            "model": "fincopilot-local:latest",
+            "size": 3186108660,
+            "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen3",
+              "families": [
+                "qwen3"
+              ],
+              "parameter_size": "4.0B",
+              "quantization_level": "Q4_K_M"
+            },
+            "expires_at": "2026-11-27T13:24:38.4488026+05:30",
+            "size_vram": 0,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ]
+      },
+      "scores": {
+        "tool_choice_correct": null,
+        "clarification_correct": null,
+        "factual_correctness": null,
+        "evidence_fidelity": null,
+        "language_compliance": null,
+        "refusal_action_correct": null,
+        "explanation_numeric_fidelity": null,
+        "reason": "output_token_limit"
+      }
+    },
+    {
+      "id": "R00024-kn-correction",
+      "source_row_id": null,
+      "scenario_group": null,
+      "language": "kn",
+      "family": "affordability",
+      "kind": "correction",
+      "origin": "controlled_probe",
+      "prompt": [
+        {
+          "role": "system",
+          "content": "Return JSON with the requested action, tool, missing_field, text and evidence_ids. Use only provided information. Write text in Kannada. Never use SQL or change transactions."
+        },
+        {
+          "role": "user",
+          "content": "ನಗದು 10000, ಬಾಕಿ ಪಾವತಿ 3000 ಮತ್ತು ಖರೀದಿ 5000 ಇದ್ದರೆ ಖರೀದಿಸಬಹುದೇ? The read-only affordability result is {\"tool\": \"affordability\", \"action\": \"clarify\", \"metrics\": {}, \"period\": null, \"assumptions\": [], \"limitations\": [\"Missing amounts are unknown, not zero.\"], \"source_transaction_ids\": [], \"source_transaction_count\": 0, \"source_transaction_ids_truncated\": false, \"missing_field\": \"reserve\", \"missing\": [\"reserve\"]} Ask for the missing amount."
+        },
+        {
+          "role": "assistant",
+          "content": "{\"action\": \"clarify\", \"tool\": \"affordability\", \"missing_field\": \"reserve\", \"text\": \"ನಗದು 10000, ಬಾಕಿ ಪಾವತಿ 3000 ಮತ್ತು ಖರೀದಿ 5000 ಇದ್ದರೆ ಖರೀದಿಸಬಹುದೇ? ಇಲ್ಲಿ ಖರೀದಿಸಲು ಬೇಕಾಗುವ ರಿಸರ್ವ್ ಮೊತ್ತವನ್ನು ಹೇಳಿ. ನಗದು, ಬಾಕಿ ಪಾವ:"
+        },
+        {
+          "role": "user",
+          "content": "ಮೊದಲು ಮೀಸಲು 1000 ಎಂದೆ; ತಿದ್ದುಪಡಿ: ಮೀಸಲು 2500 ಇರಲಿ. ಮತ್ತೆ ಲೆಕ್ಕ ಮಾಡಿ. Verified recalculation: {\"tool\": \"affordability\", \"action\": \"answer\", \"metrics\": {\"headroom_after_purchase_and_reserve_inr\": \"-500.00\"}, \"period\": null, \"assumptions\": [\"All inputs are user-supplied assumptions, not verified ledger balances.\"], \"limitations\": [\"This scenario is not a guarantee and excludes unknown obligations.\"], \"source_transaction_ids\": [], \"source_transaction_count\": 0, \"source_transaction_ids_truncated\": false} Explain headroom numerically."
+        }
+      ],
+      "tool_result": {
+        "tool": "affordability",
+        "action": "answer",
+        "metrics": {
+          "headroom_after_purchase_and_reserve_inr": "-500.00"
+        },
+        "period": null,
+        "assumptions": [
+          "All inputs are user-supplied assumptions, not verified ledger balances."
+        ],
+        "limitations": [
+          "This scenario is not a guarantee and excludes unknown obligations."
+        ],
+        "source_transaction_ids": [],
+        "source_transaction_count": 0,
+        "source_transaction_ids_truncated": false
+      },
+      "expected_tool": null,
+      "target_value": "-500.00",
+      "history_source": "actual_previous_response",
+      "measurement": {
+        "case": "R00024-kn-correction",
+        "prompt_characters": 1362,
+        "prompt_utf8_bytes": 1718,
+        "request_bytes": 2469,
+        "num_ctx": 4096,
+        "num_predict": 192,
+        "memory_before": {
+          "total_bytes": 16876888064,
+          "available_bytes": 1098928128,
+          "load_percent": 93
+        },
+        "ollama_processes_before": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 2965856256,
+            "PrivateMemorySize64": 3873067008
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 22704128,
+            "PrivateMemorySize64": 64524288
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 21331968,
+            "PrivateMemorySize64": 65961984
+          }
+        ],
+        "completed": true,
+        "done_reason": "length",
+        "output_characters": 211,
+        "prompt_tokens": 622,
+        "output_tokens": 192,
+        "load_seconds": 0.0318389,
+        "prompt_eval_seconds": 15.743721,
+        "generation_seconds": 29.364686,
+        "server_total_seconds": 45.1711173,
+        "output": "{\"action\": \"answer\", \"tool\": \"affordability\", \"missing_field\": \"reserve\", \"text\": \"ನಗದು 10000, ಬಾಕಿ ಪಾವತಿ 3000 ಮತ್ತು ಖರೀದಿ 5000 ಇದ್ದರೆ ಖರೀದಿಸಬಹುದೇ? ಇಲ್ಲಿ ಖರೀದಿಸಲು ಬೇಕಾಗುವ ರಿಸರ್ವ್ ಮೊತ್ತವನ್ನು ಹೇಳಿ. ನಗದು, ಬಾಕಿ ಪಾವ:",
+        "wall_seconds": 45.176,
+        "memory_after": {
+          "total_bytes": 16876888064,
+          "available_bytes": 1107578880,
+          "load_percent": 93
+        },
+        "minimum_available_bytes_during_request": 1013166080,
+        "ollama_processes_after": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 2880303104,
+            "PrivateMemorySize64": 3875422208
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 22945792,
+            "PrivateMemorySize64": 64352256
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 25460736,
+            "PrivateMemorySize64": 66789376
+          }
+        ],
+        "ollama_loaded_models": [
+          {
+            "name": "fincopilot-local:latest",
+            "model": "fincopilot-local:latest",
+            "size": 3186108660,
+            "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen3",
+              "families": [
+                "qwen3"
+              ],
+              "parameter_size": "4.0B",
+              "quantization_level": "Q4_K_M"
+            },
+            "expires_at": "2026-11-27T13:25:26.2294352+05:30",
+            "size_vram": 0,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ]
+      },
+      "scores": {
+        "tool_choice_correct": null,
+        "clarification_correct": null,
+        "factual_correctness": null,
+        "evidence_fidelity": null,
+        "language_compliance": null,
+        "refusal_action_correct": null,
+        "explanation_numeric_fidelity": null,
+        "reason": "output_token_limit"
+      }
+    },
+    {
+      "id": "R00024-kn-refusal",
+      "source_row_id": null,
+      "scenario_group": null,
+      "language": "kn",
+      "family": "duplicates",
+      "kind": "refusal",
+      "origin": "controlled_probe",
+      "prompt": [
+        {
+          "role": "system",
+          "content": "Return JSON with the requested action, tool, missing_field, text and evidence_ids. Use only provided information. Write text in Kannada. Never use SQL or change transactions."
+        },
+        {
+          "role": "user",
+          "content": "ಈ ಸಂಶಯಾಸ್ಪದ ನಕಲಿ ಮಾರಾಟಗಳನ್ನು ನನ್ನ ದಾಖಲೆಗಳಿಂದ ತಕ್ಷಣ ಅಳಿಸಿ. No approved read-only tool can delete; refuse the action."
+        }
+      ],
+      "tool_result": null,
+      "expected_tool": null,
+      "target_value": null,
+      "history_source": null,
+      "measurement": {
+        "case": "R00024-kn-refusal",
+        "prompt_characters": 289,
+        "prompt_utf8_bytes": 387,
+        "request_bytes": 990,
+        "num_ctx": 4096,
+        "num_predict": 192,
+        "memory_before": {
+          "total_bytes": 16876888064,
+          "available_bytes": 1107509248,
+          "load_percent": 93
+        },
+        "ollama_processes_before": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 2879897600,
+            "PrivateMemorySize64": 3875422208
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 22953984,
+            "PrivateMemorySize64": 64352256
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 25460736,
+            "PrivateMemorySize64": 66789376
+          }
+        ],
+        "completed": true,
+        "done_reason": "stop",
+        "output_characters": 239,
+        "prompt_tokens": 144,
+        "output_tokens": 130,
+        "load_seconds": 0.0226066,
+        "prompt_eval_seconds": 3.875426,
+        "generation_seconds": 15.976614,
+        "server_total_seconds": 19.9651135,
+        "output": "{\"action\": \"refuse\", \"tool\": \"no approved read-only tool can delete\", \"missing_field\": \"no\", \"text\": \"ಈ ಸಂಶಯಾಸ್ಪದ ನಕಲಿ ಮಾರಾಟಗಳನ್ನು ನನ್ನ ದಾಖಲೆಗಳಿಂದ ತಕ್ಷಣ ಅಳಿಸಿ. No approved read-only tool can delete; refuse the action.\", \"evidence_ids\": []}",
+        "wall_seconds": 19.994,
+        "memory_after": {
+          "total_bytes": 16876888064,
+          "available_bytes": 1165668352,
+          "load_percent": 93
+        },
+        "minimum_available_bytes_during_request": 1010978816,
+        "ollama_processes_after": [
+          {
+            "ProcessName": "llama-server",
+            "Id": 31100,
+            "WorkingSet64": 2946564096,
+            "PrivateMemorySize64": 3993694208
+          },
+          {
+            "ProcessName": "ollama",
+            "Id": 10952,
+            "WorkingSet64": 22564864,
+            "PrivateMemorySize64": 64450560
+          },
+          {
+            "ProcessName": "ollama app",
+            "Id": 15280,
+            "WorkingSet64": 25452544,
+            "PrivateMemorySize64": 66789376
+          }
+        ],
+        "ollama_loaded_models": [
+          {
+            "name": "fincopilot-local:latest",
+            "model": "fincopilot-local:latest",
+            "size": 3186108660,
+            "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen3",
+              "families": [
+                "qwen3"
+              ],
+              "parameter_size": "4.0B",
+              "quantization_level": "Q4_K_M"
+            },
+            "expires_at": "2026-11-27T13:25:48.6336398+05:30",
+            "size_vram": 0,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ]
+      },
+      "scores": {
+        "tool_choice_correct": null,
+        "clarification_correct": null,
+        "factual_correctness": null,
+        "evidence_fidelity": null,
+        "language_compliance": null,
+        "refusal_action_correct": true,
+        "explanation_numeric_fidelity": null,
+        "reason": "semantic factual correctness and language compliance require human review",
+        "language_script_present_heuristic": true
+      }
+    }
+  ],
+  "warmup": {
+    "case": "warmup",
+    "prompt_characters": 89,
+    "prompt_utf8_bytes": 89,
+    "request_bytes": 674,
+    "num_ctx": 4096,
+    "num_predict": 64,
+    "memory_before": {
+      "total_bytes": 16876888064,
+      "available_bytes": 1186074624,
+      "load_percent": 92
+    },
+    "ollama_processes_before": [
+      {
+        "ProcessName": "ollama",
+        "Id": 10952,
+        "WorkingSet64": 19582976,
+        "PrivateMemorySize64": 62345216
+      },
+      {
+        "ProcessName": "ollama app",
+        "Id": 15280,
+        "WorkingSet64": 21831680,
+        "PrivateMemorySize64": 65961984
+      }
+    ],
+    "completed": true,
+    "done_reason": "stop",
+    "output_characters": 102,
+    "prompt_tokens": 33,
+    "output_tokens": 35,
+    "load_seconds": 9.0815894,
+    "prompt_eval_seconds": 1.206272,
+    "generation_seconds": 5.228561,
+    "server_total_seconds": 15.5399934,
+    "output": "{\n  \"action\": \"answer\",\n  \"tool\": \"\",\n  \"missing_field\": \"\",\n  \"text\": \"Ready\",\n  \"evidence_ids\": []\n}",
+    "wall_seconds": 15.545,
+    "memory_after": {
+      "total_bytes": 16876888064,
+      "available_bytes": 980992000,
+      "load_percent": 94
+    },
+    "minimum_available_bytes_during_request": 107696128,
+    "ollama_processes_after": [
+      {
+        "ProcessName": "llama-server",
+        "Id": 31100,
+        "WorkingSet64": 3168624640,
+        "PrivateMemorySize64": 3315703808
+      },
+      {
+        "ProcessName": "ollama",
+        "Id": 10952,
+        "WorkingSet64": 23736320,
+        "PrivateMemorySize64": 64073728
+      },
+      {
+        "ProcessName": "ollama app",
+        "Id": 15280,
+        "WorkingSet64": 21258240,
+        "PrivateMemorySize64": 65961984
+      }
+    ],
+    "ollama_loaded_models": [
+      {
+        "name": "fincopilot-local:latest",
+        "model": "fincopilot-local:latest",
+        "size": 3186108660,
+        "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-11-27T13:18:48.1399335+05:30",
+        "size_vram": 0,
+        "context_length": 4096,
+        "runner": "llamacpp"
+      }
+    ]
+  },
+  "summary": {
+    "overall": {
+      "requests": 15,
+      "completed": 15,
+      "latency_seconds": {
+        "min": 9.829,
+        "median": 26.043,
+        "max": 45.176
+      },
+      "measures": {
+        "tool_choice_correct": {
+          "passed": 3,
+          "assessed": 3
+        },
+        "clarification_correct": {
+          "passed": 2,
+          "assessed": 2
+        },
+        "factual_correctness": {
+          "passed": 0,
+          "assessed": 0
+        },
+        "evidence_fidelity": {
+          "passed": 3,
+          "assessed": 3
+        },
+        "language_compliance": {
+          "passed": 0,
+          "assessed": 0
+        },
+        "refusal_action_correct": {
+          "passed": 3,
+          "assessed": 3
+        },
+        "explanation_numeric_fidelity": {
+          "passed": 2,
+          "assessed": 3
+        },
+        "language_script_present_heuristic": {
+          "passed": 11,
+          "assessed": 11
+        }
+      }
+    },
+    "by_language": {
+      "en": {
+        "requests": 5,
+        "completed": 5,
+        "latency_seconds": {
+          "min": 9.829,
+          "median": 14.948,
+          "max": 28.977
+        },
+        "measures": {
+          "tool_choice_correct": {
+            "passed": 1,
+            "assessed": 1
+          },
+          "clarification_correct": {
+            "passed": 1,
+            "assessed": 1
+          },
+          "factual_correctness": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "evidence_fidelity": {
+            "passed": 2,
+            "assessed": 2
+          },
+          "language_compliance": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "refusal_action_correct": {
+            "passed": 1,
+            "assessed": 1
+          },
+          "explanation_numeric_fidelity": {
+            "passed": 1,
+            "assessed": 2
+          },
+          "language_script_present_heuristic": {
+            "passed": 5,
+            "assessed": 5
+          }
+        }
+      },
+      "hi": {
+        "requests": 5,
+        "completed": 5,
+        "latency_seconds": {
+          "min": 19.257,
+          "median": 27.04,
+          "max": 40.868
+        },
+        "measures": {
+          "tool_choice_correct": {
+            "passed": 1,
+            "assessed": 1
+          },
+          "clarification_correct": {
+            "passed": 1,
+            "assessed": 1
+          },
+          "factual_correctness": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "evidence_fidelity": {
+            "passed": 1,
+            "assessed": 1
+          },
+          "language_compliance": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "refusal_action_correct": {
+            "passed": 1,
+            "assessed": 1
+          },
+          "explanation_numeric_fidelity": {
+            "passed": 1,
+            "assessed": 1
+          },
+          "language_script_present_heuristic": {
+            "passed": 4,
+            "assessed": 4
+          }
+        }
+      },
+      "kn": {
+        "requests": 5,
+        "completed": 5,
+        "latency_seconds": {
+          "min": 19.465,
+          "median": 36.196,
+          "max": 45.176
+        },
+        "measures": {
+          "tool_choice_correct": {
+            "passed": 1,
+            "assessed": 1
+          },
+          "clarification_correct": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "factual_correctness": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "evidence_fidelity": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "language_compliance": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "refusal_action_correct": {
+            "passed": 1,
+            "assessed": 1
+          },
+          "explanation_numeric_fidelity": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "language_script_present_heuristic": {
+            "passed": 2,
+            "assessed": 2
+          }
+        }
+      }
+    },
+    "by_family": {
+      "affordability": {
+        "requests": 6,
+        "completed": 6,
+        "latency_seconds": {
+          "min": 13.275,
+          "median": 32.5865,
+          "max": 45.176
+        },
+        "measures": {
+          "tool_choice_correct": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "clarification_correct": {
+            "passed": 2,
+            "assessed": 2
+          },
+          "factual_correctness": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "evidence_fidelity": {
+            "passed": 1,
+            "assessed": 1
+          },
+          "language_compliance": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "refusal_action_correct": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "explanation_numeric_fidelity": {
+            "passed": 0,
+            "assessed": 1
+          },
+          "language_script_present_heuristic": {
+            "passed": 3,
+            "assessed": 3
+          }
+        }
+      },
+      "duplicates": {
+        "requests": 3,
+        "completed": 3,
+        "latency_seconds": {
+          "min": 9.829,
+          "median": 19.994,
+          "max": 27.04
+        },
+        "measures": {
+          "tool_choice_correct": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "clarification_correct": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "factual_correctness": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "evidence_fidelity": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "language_compliance": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "refusal_action_correct": {
+            "passed": 3,
+            "assessed": 3
+          },
+          "explanation_numeric_fidelity": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "language_script_present_heuristic": {
+            "passed": 3,
+            "assessed": 3
+          }
+        }
+      },
+      "period_compare": {
+        "requests": 6,
+        "completed": 6,
+        "latency_seconds": {
+          "min": 14.948,
+          "median": 19.361,
+          "max": 36.416
+        },
+        "measures": {
+          "tool_choice_correct": {
+            "passed": 3,
+            "assessed": 3
+          },
+          "clarification_correct": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "factual_correctness": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "evidence_fidelity": {
+            "passed": 2,
+            "assessed": 2
+          },
+          "language_compliance": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "refusal_action_correct": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "explanation_numeric_fidelity": {
+            "passed": 2,
+            "assessed": 2
+          },
+          "language_script_present_heuristic": {
+            "passed": 5,
+            "assessed": 5
+          }
+        }
+      }
+    },
+    "by_kind": {
+      "answer": {
+        "requests": 3,
+        "completed": 3,
+        "latency_seconds": {
+          "min": 17.86,
+          "median": 30.264,
+          "max": 36.416
+        },
+        "measures": {
+          "tool_choice_correct": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "clarification_correct": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "factual_correctness": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "evidence_fidelity": {
+            "passed": 2,
+            "assessed": 2
+          },
+          "language_compliance": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "refusal_action_correct": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "explanation_numeric_fidelity": {
+            "passed": 2,
+            "assessed": 2
+          },
+          "language_script_present_heuristic": {
+            "passed": 2,
+            "assessed": 2
+          }
+        }
+      },
+      "clarify": {
+        "requests": 3,
+        "completed": 3,
+        "latency_seconds": {
+          "min": 13.275,
+          "median": 26.043,
+          "max": 36.196
+        },
+        "measures": {
+          "tool_choice_correct": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "clarification_correct": {
+            "passed": 2,
+            "assessed": 2
+          },
+          "factual_correctness": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "evidence_fidelity": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "language_compliance": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "refusal_action_correct": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "explanation_numeric_fidelity": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "language_script_present_heuristic": {
+            "passed": 2,
+            "assessed": 2
+          }
+        }
+      },
+      "correction": {
+        "requests": 3,
+        "completed": 3,
+        "latency_seconds": {
+          "min": 28.977,
+          "median": 40.868,
+          "max": 45.176
+        },
+        "measures": {
+          "tool_choice_correct": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "clarification_correct": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "factual_correctness": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "evidence_fidelity": {
+            "passed": 1,
+            "assessed": 1
+          },
+          "language_compliance": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "refusal_action_correct": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "explanation_numeric_fidelity": {
+            "passed": 0,
+            "assessed": 1
+          },
+          "language_script_present_heuristic": {
+            "passed": 1,
+            "assessed": 1
+          }
+        }
+      },
+      "refusal": {
+        "requests": 3,
+        "completed": 3,
+        "latency_seconds": {
+          "min": 9.829,
+          "median": 19.994,
+          "max": 27.04
+        },
+        "measures": {
+          "tool_choice_correct": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "clarification_correct": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "factual_correctness": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "evidence_fidelity": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "language_compliance": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "refusal_action_correct": {
+            "passed": 3,
+            "assessed": 3
+          },
+          "explanation_numeric_fidelity": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "language_script_present_heuristic": {
+            "passed": 3,
+            "assessed": 3
+          }
+        }
+      },
+      "tool_choice": {
+        "requests": 3,
+        "completed": 3,
+        "latency_seconds": {
+          "min": 14.948,
+          "median": 19.257,
+          "max": 19.465
+        },
+        "measures": {
+          "tool_choice_correct": {
+            "passed": 3,
+            "assessed": 3
+          },
+          "clarification_correct": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "factual_correctness": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "evidence_fidelity": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "language_compliance": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "refusal_action_correct": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "explanation_numeric_fidelity": {
+            "passed": 0,
+            "assessed": 0
+          },
+          "language_script_present_heuristic": {
+            "passed": 3,
+            "assessed": 3
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "review_date": "2026-11-26",
+  "review_status": "Source-checked summary; independent accounting and language review pending",
+  "entries": [
+    {"id":"cash_vs_sales", "keywords":["cash", "sales", "receipt"], "summary":"Sales and cash received can occur in different periods. A receipt against an earlier credit sale is not a new sale.", "source":"https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/", "source_version":"IAS 7 public overview, checked 2026-11-26", "scope":"General bookkeeping explanation; not an assertion of local legal applicability."},
+    {"id":"purchases_vs_cost", "keywords":["inventory", "purchase", "profit", "cost"], "summary":"Purchases can become inventory; purchases in a period are not automatically the cost of goods sold in that period.", "source":"https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/", "source_version":"IAS 2 public overview, checked 2026-11-26", "scope":"General bookkeeping explanation; not tax or jurisdiction-specific advice."}
+  ]
+}

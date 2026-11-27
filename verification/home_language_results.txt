@@ -1,0 +1,4 @@
+2026-11-26 11:02:06.920 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+[1795690928.222330] [061f90028c6c:2753 :f]        vfs_fuse.c:413  UCX  ERROR failed to create VFS socket: Operation not permitted
+2026-11-26 11:02:08.978 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+Live Kannada/Hindi home language switching and translation-key parity passed.

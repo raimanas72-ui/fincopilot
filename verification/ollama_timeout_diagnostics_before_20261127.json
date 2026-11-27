@@ -1,0 +1,331 @@
+{
+  "model": "fincopilot-local:latest",
+  "model_digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+  "ollama_version": {
+    "version": "0.40.16"
+  },
+  "dataset_manifest_sha256": "3b42ed3c04e8671af1c850e416621f0620886871e76c394a7ee2857c3f2f9b4c",
+  "loaded_before": [],
+  "cases": [
+    {
+      "case": "warmup",
+      "prompt_characters": 28,
+      "prompt_utf8_bytes": 28,
+      "request_bytes": 251,
+      "num_ctx": 4096,
+      "num_predict": 64,
+      "memory_before": {
+        "total_bytes": 16876888064,
+        "available_bytes": 2860056576,
+        "load_percent": 83
+      },
+      "ollama_processes_before": [
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 11317248,
+          "PrivateMemorySize64": 62119936
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 24211456,
+          "PrivateMemorySize64": 65155072
+        }
+      ],
+      "completed": true,
+      "done_reason": "stop",
+      "output_characters": 19,
+      "prompt_tokens": 20,
+      "output_tokens": 9,
+      "load_seconds": 7.7783065,
+      "prompt_eval_seconds": 0.6772,
+      "generation_seconds": 0.997089,
+      "server_total_seconds": 9.4902753,
+      "output": "{\n  \"ready\": true\n}",
+      "wall_seconds": 9.495,
+      "memory_after": {
+        "total_bytes": 16876888064,
+        "available_bytes": 454279168,
+        "load_percent": 97
+      },
+      "minimum_available_bytes_during_request": 357396480,
+      "ollama_processes_after": [
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 19791872,
+          "PrivateMemorySize64": 64024576
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 24190976,
+          "PrivateMemorySize64": 65155072
+        }
+      ],
+      "ollama_loaded_models": [
+        {
+          "name": "fincopilot-local:latest",
+          "model": "fincopilot-local:latest",
+          "size": 3186108660,
+          "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen3",
+            "families": [
+              "qwen3"
+            ],
+            "parameter_size": "4.0B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-11-27T07:55:26.1130987+05:30",
+          "size_vram": 0,
+          "context_length": 4096,
+          "runner": "llamacpp"
+        }
+      ]
+    },
+    {
+      "case": "R00004-en",
+      "prompt_characters": 829,
+      "prompt_utf8_bytes": 829,
+      "request_bytes": 1180,
+      "num_ctx": 4096,
+      "num_predict": 384,
+      "memory_before": {
+        "total_bytes": 16876888064,
+        "available_bytes": 507445248,
+        "load_percent": 96
+      },
+      "ollama_processes_before": [
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 19791872,
+          "PrivateMemorySize64": 64024576
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 24190976,
+          "PrivateMemorySize64": 65155072
+        }
+      ],
+      "completed": true,
+      "done_reason": "stop",
+      "output_characters": 334,
+      "prompt_tokens": 283,
+      "output_tokens": 156,
+      "load_seconds": 0.0251393,
+      "prompt_eval_seconds": 7.923019,
+      "generation_seconds": 23.16354,
+      "server_total_seconds": 31.1286506,
+      "output": "{\n  \"action\": \"answer\",\n  \"metrics\": {\n    \"total_unpaid_amount_inr\": \"10225.00\"\n  },\n  \"evidence_ids\": [\n    \"SYN-R00004-00\",\n    \"SYN-R00004-01\",\n    \"SYN-R00004-02\"\n  ],\n  \"explanation\": \"The total unpaid amount for customers in the period 2026-10 is calculated by summing the amounts: 2250.00 + 7850.00 + 125.00 = 10225.00 INR.\"\n}",
+      "wall_seconds": 31.135,
+      "memory_after": {
+        "total_bytes": 16876888064,
+        "available_bytes": 1738211328,
+        "load_percent": 89
+      },
+      "minimum_available_bytes_during_request": 667029504,
+      "ollama_processes_after": [
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 20815872,
+          "PrivateMemorySize64": 64102400
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 16384,
+          "PrivateMemorySize64": 65155072
+        }
+      ],
+      "ollama_loaded_models": [
+        {
+          "name": "fincopilot-local:latest",
+          "model": "fincopilot-local:latest",
+          "size": 3186108660,
+          "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen3",
+            "families": [
+              "qwen3"
+            ],
+            "parameter_size": "4.0B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-11-27T07:55:59.2294422+05:30",
+          "size_vram": 0,
+          "context_length": 4096,
+          "runner": "llamacpp"
+        }
+      ]
+    },
+    {
+      "case": "R00004-hi",
+      "prompt_characters": 814,
+      "prompt_utf8_bytes": 886,
+      "request_bytes": 1237,
+      "num_ctx": 4096,
+      "num_predict": 384,
+      "memory_before": {
+        "total_bytes": 16876888064,
+        "available_bytes": 1735892992,
+        "load_percent": 89
+      },
+      "ollama_processes_before": [
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 20815872,
+          "PrivateMemorySize64": 64102400
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 16384,
+          "PrivateMemorySize64": 65155072
+        }
+      ],
+      "completed": true,
+      "done_reason": "stop",
+      "output_characters": 277,
+      "prompt_tokens": 313,
+      "output_tokens": 143,
+      "load_seconds": 0.0299916,
+      "prompt_eval_seconds": 7.995141,
+      "generation_seconds": 19.819866,
+      "server_total_seconds": 27.922382,
+      "output": "{\n  \"action\": \"answer\",\n  \"metrics\": {\n    \"total_unpaid_invoices_inr\": \"10225.00\"\n  },\n  \"evidence_ids\": [\n    \"SYN-R00004-00\",\n    \"SYN-R00004-01\",\n    \"SYN-R00004-02\"\n  ],\n  \"explanation\": \"Total unpaid invoices for October 2026: 2250.00 + 7850.00 + 125.00 = 10225.00 INR\"\n}",
+      "wall_seconds": 27.927,
+      "memory_after": {
+        "total_bytes": 16876888064,
+        "available_bytes": 2381262848,
+        "load_percent": 85
+      },
+      "minimum_available_bytes_during_request": 1664237568,
+      "ollama_processes_after": [
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 4145152,
+          "PrivateMemorySize64": 64102400
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 925696,
+          "PrivateMemorySize64": 65155072
+        }
+      ],
+      "ollama_loaded_models": [
+        {
+          "name": "fincopilot-local:latest",
+          "model": "fincopilot-local:latest",
+          "size": 3186108660,
+          "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen3",
+            "families": [
+              "qwen3"
+            ],
+            "parameter_size": "4.0B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-11-27T07:56:29.1805425+05:30",
+          "size_vram": 0,
+          "context_length": 4096,
+          "runner": "llamacpp"
+        }
+      ]
+    },
+    {
+      "case": "R00004-kn",
+      "prompt_characters": 810,
+      "prompt_utf8_bytes": 880,
+      "request_bytes": 1231,
+      "num_ctx": 4096,
+      "num_predict": 384,
+      "memory_before": {
+        "total_bytes": 16876888064,
+        "available_bytes": 2365112320,
+        "load_percent": 85
+      },
+      "ollama_processes_before": [
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 5156864,
+          "PrivateMemorySize64": 64102400
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 925696,
+          "PrivateMemorySize64": 65155072
+        }
+      ],
+      "completed": true,
+      "done_reason": "stop",
+      "output_characters": 325,
+      "prompt_tokens": 329,
+      "output_tokens": 155,
+      "load_seconds": 0.0307361,
+      "prompt_eval_seconds": 8.056759,
+      "generation_seconds": 21.378906,
+      "server_total_seconds": 29.505882,
+      "output": "{\n  \"action\": \"answer\",\n  \"metrics\": {\n    \"total_unpaid_invoices_inr\": \"10225.00\"\n  },\n  \"evidence_ids\": [\n    \"SYN-R00004-00\",\n    \"SYN-R00004-01\",\n    \"SYN-R00004-02\"\n  ],\n  \"explanation\": \"The total unpaid invoices for the period 2026-10 is calculated by summing the amounts: 2250.00 + 7850.00 + 125.00 = 10225.00 INR.\"\n}",
+      "wall_seconds": 29.512,
+      "memory_after": {
+        "total_bytes": 16876888064,
+        "available_bytes": 2921938944,
+        "load_percent": 82
+      },
+      "minimum_available_bytes_during_request": 2328207360,
+      "ollama_processes_after": [
+        {
+          "ProcessName": "ollama",
+          "Id": 10952,
+          "WorkingSet64": 20500480,
+          "PrivateMemorySize64": 64356352
+        },
+        {
+          "ProcessName": "ollama app",
+          "Id": 15280,
+          "WorkingSet64": 1470464,
+          "PrivateMemorySize64": 65093632
+        }
+      ],
+      "ollama_loaded_models": [
+        {
+          "name": "fincopilot-local:latest",
+          "model": "fincopilot-local:latest",
+          "size": 3186108660,
+          "digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen3",
+            "families": [
+              "qwen3"
+            ],
+            "parameter_size": "4.0B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-11-27T07:57:00.9386962+05:30",
+          "size_vram": 0,
+          "context_length": 4096,
+          "runner": "llamacpp"
+        }
+      ]
+    }
+  ]
+}

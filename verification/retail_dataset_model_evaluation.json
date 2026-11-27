@@ -1,0 +1,248 @@
+{
+  "status": "complete",
+  "model": "fincopilot-local:latest",
+  "model_digest": "9bf0b3dcbb8d59707775cdc1cb73d1fdd9afb226413820398e3af3c44f3e8c74",
+  "dataset_manifest_sha256": "3b42ed3c04e8671af1c850e416621f0620886871e76c394a7ee2857c3f2f9b4c",
+  "held_out_sample_note": "Two held-out scenarios, each translated into three languages; not independent examples.",
+  "clarification_note": "No test rows require clarification. Three train rows from one scenario are a diagnostic, not held-out accuracy.",
+  "scoring_note": "Strict metric scoring requires exact names and values. Numeric value matching ignores names and does not prove semantic correctness. Action scores do not assess explanation quality. Evidence IDs are checked against initial records; clarification quality needs human review.",
+  "summary": {
+    "held_out": {
+      "dues/en": {
+        "cases": 1,
+        "action_correct": 0,
+        "metric_cases": 1,
+        "strict_metrics_correct": 0,
+        "numeric_values_match": 0,
+        "timeouts": 1,
+        "evidence_errors": 0,
+        "evidence_incomplete": 0,
+        "evidence_unassessed": 1
+      },
+      "dues/hi": {
+        "cases": 1,
+        "action_correct": 1,
+        "metric_cases": 1,
+        "strict_metrics_correct": 0,
+        "numeric_values_match": 1,
+        "timeouts": 0,
+        "evidence_errors": 0,
+        "evidence_incomplete": 0,
+        "evidence_unassessed": 0
+      },
+      "dues/kn": {
+        "cases": 1,
+        "action_correct": 0,
+        "metric_cases": 1,
+        "strict_metrics_correct": 0,
+        "numeric_values_match": 0,
+        "timeouts": 1,
+        "evidence_errors": 0,
+        "evidence_incomplete": 0,
+        "evidence_unassessed": 1
+      },
+      "sales_vs_cash/en": {
+        "cases": 1,
+        "action_correct": 0,
+        "metric_cases": 1,
+        "strict_metrics_correct": 0,
+        "numeric_values_match": 0,
+        "timeouts": 1,
+        "evidence_errors": 0,
+        "evidence_incomplete": 0,
+        "evidence_unassessed": 1
+      },
+      "sales_vs_cash/hi": {
+        "cases": 1,
+        "action_correct": 0,
+        "metric_cases": 1,
+        "strict_metrics_correct": 0,
+        "numeric_values_match": 0,
+        "timeouts": 1,
+        "evidence_errors": 0,
+        "evidence_incomplete": 0,
+        "evidence_unassessed": 1
+      },
+      "sales_vs_cash/kn": {
+        "cases": 1,
+        "action_correct": 0,
+        "metric_cases": 1,
+        "strict_metrics_correct": 0,
+        "numeric_values_match": 0,
+        "timeouts": 1,
+        "evidence_errors": 0,
+        "evidence_incomplete": 0,
+        "evidence_unassessed": 1
+      }
+    },
+    "training_clarification_diagnostic": {
+      "affordability/en": {
+        "cases": 1,
+        "action_correct": 0,
+        "metric_cases": 0,
+        "strict_metrics_correct": 0,
+        "numeric_values_match": 0,
+        "timeouts": 1,
+        "evidence_errors": 0,
+        "evidence_incomplete": 0,
+        "evidence_unassessed": 1
+      },
+      "affordability/hi": {
+        "cases": 1,
+        "action_correct": 0,
+        "metric_cases": 0,
+        "strict_metrics_correct": 0,
+        "numeric_values_match": 0,
+        "timeouts": 1,
+        "evidence_errors": 0,
+        "evidence_incomplete": 0,
+        "evidence_unassessed": 1
+      },
+      "affordability/kn": {
+        "cases": 1,
+        "action_correct": 0,
+        "metric_cases": 0,
+        "strict_metrics_correct": 0,
+        "numeric_values_match": 0,
+        "timeouts": 1,
+        "evidence_errors": 0,
+        "evidence_incomplete": 0,
+        "evidence_unassessed": 1
+      }
+    }
+  },
+  "results": [
+    {
+      "case_id": "R00004-en",
+      "scenario_group": "R00004",
+      "family": "dues",
+      "language": "en",
+      "evaluation_group": "held_out",
+      "expected_action": "answer",
+      "error": "TimeoutError",
+      "action_correct": false,
+      "strict_metrics_correct": false,
+      "seconds": 30.012,
+      "numeric_values_match": null
+    },
+    {
+      "case_id": "R00004-hi",
+      "scenario_group": "R00004",
+      "family": "dues",
+      "language": "hi",
+      "evaluation_group": "held_out",
+      "expected_action": "answer",
+      "response": {
+        "action": "answer",
+        "metrics": {
+          "total_unpaid_invoices_inr": "10225.00"
+        },
+        "evidence_ids": [
+          "SYN-R00004-00",
+          "SYN-R00004-01",
+          "SYN-R00004-02"
+        ],
+        "explanation": "Total unpaid invoices for October 2026: 2250.00 + 7850.00 + 125.00 = 10225.00 INR"
+      },
+      "action_correct": true,
+      "strict_metrics_correct": false,
+      "evidence_unknown_ids": [],
+      "evidence_complete": true,
+      "clarification_text_present": null,
+      "error": null,
+      "seconds": 25.829,
+      "numeric_values_match": true
+    },
+    {
+      "case_id": "R00004-kn",
+      "scenario_group": "R00004",
+      "family": "dues",
+      "language": "kn",
+      "evaluation_group": "held_out",
+      "expected_action": "answer",
+      "error": "TimeoutError",
+      "action_correct": false,
+      "strict_metrics_correct": false,
+      "seconds": 30.003,
+      "numeric_values_match": null
+    },
+    {
+      "case_id": "R00008-en",
+      "scenario_group": "R00008",
+      "family": "sales_vs_cash",
+      "language": "en",
+      "evaluation_group": "held_out",
+      "expected_action": "answer",
+      "error": "TimeoutError",
+      "action_correct": false,
+      "strict_metrics_correct": false,
+      "seconds": 30.01,
+      "numeric_values_match": null
+    },
+    {
+      "case_id": "R00008-hi",
+      "scenario_group": "R00008",
+      "family": "sales_vs_cash",
+      "language": "hi",
+      "evaluation_group": "held_out",
+      "expected_action": "answer",
+      "error": "TimeoutError",
+      "action_correct": false,
+      "strict_metrics_correct": false,
+      "seconds": 30.006,
+      "numeric_values_match": null
+    },
+    {
+      "case_id": "R00008-kn",
+      "scenario_group": "R00008",
+      "family": "sales_vs_cash",
+      "language": "kn",
+      "evaluation_group": "held_out",
+      "expected_action": "answer",
+      "error": "TimeoutError",
+      "action_correct": false,
+      "strict_metrics_correct": false,
+      "seconds": 30.01,
+      "numeric_values_match": null
+    },
+    {
+      "case_id": "R00010-en",
+      "scenario_group": "R00010",
+      "family": "affordability",
+      "language": "en",
+      "evaluation_group": "training_clarification_diagnostic",
+      "expected_action": "clarify",
+      "error": "TimeoutError",
+      "action_correct": false,
+      "strict_metrics_correct": null,
+      "seconds": 30.016,
+      "numeric_values_match": null
+    },
+    {
+      "case_id": "R00010-hi",
+      "scenario_group": "R00010",
+      "family": "affordability",
+      "language": "hi",
+      "evaluation_group": "training_clarification_diagnostic",
+      "expected_action": "clarify",
+      "error": "TimeoutError",
+      "action_correct": false,
+      "strict_metrics_correct": null,
+      "seconds": 30.015,
+      "numeric_values_match": null
+    },
+    {
+      "case_id": "R00010-kn",
+      "scenario_group": "R00010",
+      "family": "affordability",
+      "language": "kn",
+      "evaluation_group": "training_clarification_diagnostic",
+      "expected_action": "clarify",
+      "error": "TimeoutError",
+      "action_correct": false,
+      "strict_metrics_correct": null,
+      "seconds": 30.005,
+      "numeric_values_match": null
+    }
+  ]
+}

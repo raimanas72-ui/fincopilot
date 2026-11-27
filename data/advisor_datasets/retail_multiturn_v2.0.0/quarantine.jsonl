@@ -1,0 +1,3 @@
+{"family": "partial_payment", "id": "Q01", "reason": "Persisting an invoice-specific receipt allocation is not supported by the read-only tools; the ledger does not store the link."}
+{"family": "customer_dues", "id": "Q02", "reason": "A verified opening receivable balance without a recorded sale or owner confirmation cannot be inferred from an empty ledger."}
+{"family": "expenses", "id": "Q03", "reason": "Predicting a future expense from two historical values requires an unsupported forecasting model and assumptions."}

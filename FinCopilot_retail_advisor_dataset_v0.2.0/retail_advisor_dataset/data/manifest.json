@@ -1,0 +1,40 @@
+{
+  "name": "FinCopilot synthetic retail advisor dataset",
+  "version": "0.2.0",
+  "seed": 20261126,
+  "license_status": "No third-party examples incorporated; owner must decide redistribution terms",
+  "provenance": "Entirely fictional manual cases and deterministic Python calculations; no application database read",
+  "review_status": "draft",
+  "language_review": "pending human English, Hindi, Kannada review",
+  "accounting_review": "pending independent accounting review",
+  "languages": [
+    "en",
+    "hi",
+    "kn"
+  ],
+  "unique_scenarios": 1848,
+  "authored_scenarios": 48,
+  "generated_numeric_scenarios": 1800,
+  "authored_question_stems": 48,
+  "scenario_families": 12,
+  "rows": 5544,
+  "rows_by_split": {
+    "train": 2808,
+    "validation": 1368,
+    "test": 1368
+  },
+  "multi_turn_rows": 585,
+  "sha256": {
+    "train.jsonl": "47817a1a7165b97cf9d4c598b064f2381907b0a3c0dfa7e5084a77ef01e9fae4",
+    "validation.jsonl": "c41aafb49781a1d211f567a694319253d29eec67b372071662311eeaf1f84269",
+    "test.jsonl": "bf85345682513833e22833bca18d480a49392063cdb48e3c3bba78f08e0b750e",
+    "scenario_index.csv": "3e03e8fcabb709b6ec4fb46fdf4ae0a7b167b3971b7e55d6bd68a527e0acd926"
+  },
+  "caveats": [
+    "Only 48 question stems are authored; 1800 generated situations reuse those stems with varied amounts and synthetic records. Row count does not equal independent authored dialogues.",
+    "Two stems per family train, one validates and one tests; this does not measure novel-family generalisation.",
+    "Amounts and situations are fictional; labels and translations need review before production training.",
+    "Some records are summary/snapshot fixtures, not complete historical ledgers.",
+    "Read-only action traces are structured examples, not a measured model capability."
+  ]
+}

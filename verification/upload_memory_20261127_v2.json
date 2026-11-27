@@ -1,0 +1,14 @@
+{
+  "scope": "isolated fictional transaction CSV; maximum permitted bytes and rows",
+  "input_bytes": 2097152,
+  "rows": 1000,
+  "max_field_characters": 255,
+  "elapsed_seconds": 0.442,
+  "baseline_process_working_set_bytes": 93773824,
+  "sampled_peak_process_working_set_bytes": 104214528,
+  "sampled_peak_increase_bytes": 10440704,
+  "python_tracemalloc_peak_bytes": 10510699,
+  "sample_interval_seconds": 0.01,
+  "sample_count": 10,
+  "limitations": "Working set is sampled and may miss brief peaks; tracemalloc excludes native allocations. Measurements are for transaction import, not reconciliation CPU or other file types."
+}

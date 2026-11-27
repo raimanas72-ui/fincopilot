@@ -1,0 +1,4 @@
+# Offline Hindi/Kannada: MIT loader; bundled eSpeak NG GPL-3.0-or-later.
+espeakng-loader==0.2.4
+# Retain the existing English Piper model and configuration.
+piper-tts>=1.3,<2

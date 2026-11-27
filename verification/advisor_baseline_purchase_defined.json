@@ -1,0 +1,54 @@
+{
+  "model": "fincopilot-local",
+  "split": "test",
+  "dataset_sha256": "8262ceb910a3293308c1e8f1b7eb508df9001d33598e0eb96c1e8cad57a35c73",
+  "kind": "fictional held-out model outputs; correctness, clarification and evidence require human review",
+  "results": [
+    {
+      "case": "heldout_purchase-en",
+      "language": "en",
+      "scenario": "heldout_purchase",
+      "human_review": "pending",
+      "response": {
+        "answer": "No",
+        "clarification": "The synthetic facts indicate that after purchasing a refrigerator, the remaining amount is 150 rupees. Since the question asks about buying a 600 rupee refrigerator and keeping a reserve, the available cash must be at least 600 rupees plus the reserve. However, the synthetic facts only provide the remaining amount after purchase (150 rupees), not the initial available cash or the reserve amount. Therefore, it is not possible to determine if the initial available cash was sufficient to cover both the 600 rupee refrigerator and the reserve.",
+        "evidence": [
+          "synthetic:d6659496"
+        ]
+      },
+      "failure": null,
+      "seconds": 17.628
+    },
+    {
+      "case": "heldout_purchase-hi",
+      "language": "hi",
+      "scenario": "heldout_purchase",
+      "human_review": "pending",
+      "response": {
+        "answer": "न",
+        "clarification": "The synthetic facts indicate that after purchasing a fridge for 600 rupees, the remaining amount (after_purchase) is 150 rupees. This implies that the available cash was 750 rupees (600 + 150). However, the question asks if you can keep 600 rupees safe in cash after the purchase. Since the after_purchase value is 150 rupees, it means only 150 rupees remain after the purchase, not 600 rupees. Therefore, you cannot keep 600 rupees safe in cash after the purchase.",
+        "evidence": [
+          "synthetic:d6659496"
+        ]
+      },
+      "failure": null,
+      "seconds": 20.561
+    },
+    {
+      "case": "heldout_purchase-kn",
+      "language": "kn",
+      "scenario": "heldout_purchase",
+      "human_review": "pending",
+      "response": {
+        "answer": "No",
+        "clarification": "The available cash is insufficient to purchase the fridge. The synthetic fact indicates that after purchasing the fridge, 150 rupees remain, which implies that the available cash before purchase was 600 + 150 = 750 rupees. However, the question asks if 600 rupees can be saved after purchasing the fridge, which contradicts the given fact that 150 rupees remain after purchase.",
+        "evidence": [
+          "synthetic:d6659496"
+        ]
+      },
+      "failure": null,
+      "seconds": 22.476
+    }
+  ],
+  "failures": 0
+}

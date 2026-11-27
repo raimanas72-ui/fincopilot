@@ -1,0 +1,17 @@
+{
+  "version": "seed-1.0.0",
+  "scenario_groups": 15,
+  "examples": 45,
+  "translations_per_scenario": 3,
+  "review_status": "unreviewed synthetic draft; not approved for production training",
+  "splits": {
+    "train": 24,
+    "validation": 9,
+    "test": 12
+  },
+  "sha256": {
+    "train": "4e698cd2572671c4cdd552a698d30d61bf8778c0a6856646bf61857191d339f9",
+    "validation": "c46fe2f757ca4f008a8b526c1e7a249e33c7a994bbd3390ef2b7c095c2307cc2",
+    "test": "8262ceb910a3293308c1e8f1b7eb508df9001d33598e0eb96c1e8cad57a35c73"
+  }
+}

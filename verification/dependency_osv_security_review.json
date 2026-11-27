@@ -1,0 +1,23 @@
+{
+  "source": "https://api.osv.dev/v1/querybatch",
+  "scope": "installed PyPI package versions in this interpreter; OSV matches are advisory warnings, not confirmed exploitability",
+  "package_count": 70,
+  "findings": [
+    {
+      "package": "pip",
+      "version": "25.3",
+      "advisories": [
+        "GHSA-58qw-9mgm-455v",
+        "GHSA-6vgw-5pg2-w6jp",
+        "GHSA-jp4c-xjxw-mgf9",
+        "GHSA-qwm4-qh6w-59xr",
+        "GHSA-wf93-45jw-7689",
+        "PYSEC-2026-1796",
+        "PYSEC-2026-196",
+        "PYSEC-2026-2875",
+        "PYSEC-2026-2876",
+        "PYSEC-2026-3721"
+      ]
+    }
+  ]
+}
